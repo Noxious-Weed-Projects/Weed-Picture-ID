@@ -1,0 +1,89 @@
+<ContentPage
+    x:Class="KansasWeedId.App.Views.SitePage"
+    xmlns:vm="clr-namespace:KansasWeedId.App.ViewModels"
+    x:DataType="vm:SiteViewModel"
+    Title="Site">
+
+    <Grid RowDefinitions="Auto,*">
+
+    <!-- The site screen names herbicides and groups, so the label notice stays on it -->
+    <Border Grid.Row="0" Style="{StaticResource LabelNotice}" Margin="16,8,16,0">
+        <Label Text="{Binding LabelNotice}" Style="{StaticResource LabelNoticeText}" />
+    </Border>
+
+    <ScrollView Grid.Row="1">
+        <VerticalStackLayout Padding="16,12" Spacing="12" MaximumWidthRequest="760" HorizontalOptions="Start">
+
+            <Label Text="{Binding Message}" IsVisible="{Binding Message, Converter={StaticResource HasText}}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+
+            <VerticalStackLayout Spacing="12" IsVisible="{Binding IsMissing, Converter={StaticResource Not}}">
+
+                <Button Text="Record a treatment" Command="{Binding RecordCommand}" HorizontalOptions="Start" />
+                <Button Text="Plan the next treatment" Command="{Binding PlanCommand}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" />
+
+                <!-- Each weed treated here: where rotation stands, and the plan when control has been poor -->
+                <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Weeds}">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate x:DataType="vm:SiteWeedRow">
+                            <Border Style="{StaticResource Card}">
+                                <VerticalStackLayout Spacing="6">
+                                    <Label Text="{Binding Weed}" FontFamily="OpenSansSemibold" FontSize="17" SemanticProperties.HeadingLevel="Level2" />
+                                    <Label Text="{Binding LastLine}" LineBreakMode="WordWrap" />
+                                    <Label Text="{Binding Suggestion}" LineBreakMode="WordWrap" />
+                                    <Border Style="{StaticResource Callout}" IsVisible="{Binding PoorPerformance}">
+                                        <VerticalStackLayout Spacing="6">
+                                            <Label Text="{Binding Source={RelativeSource AncestorType={x:Type vm:SiteViewModel}}, Path=PerformanceTitle}" FontFamily="OpenSansSemibold" />
+                                            <Label Text="{Binding Reason}" LineBreakMode="WordWrap" />
+                                            <Button Text="Open the plan" HorizontalOptions="Start" SemanticProperties.Description="{Binding PerformanceLabel}"
+                                                    Command="{Binding Source={RelativeSource AncestorType={x:Type vm:SiteViewModel}}, Path=OpenPerformanceCommand}" CommandParameter="{Binding .}" />
+                                        </VerticalStackLayout>
+                                    </Border>
+                                    <Button Text="Plan next treatment" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" SemanticProperties.Description="{Binding PlanLabel}"
+                                            Command="{Binding Source={RelativeSource AncestorType={x:Type vm:SiteViewModel}}, Path=PlanCommand}" CommandParameter="{Binding .}" />
+                                </VerticalStackLayout>
+                            </Border>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+
+                <Label Text="Treatments" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                <Label Text="No treatments logged at this site yet." IsVisible="{Binding HasTreatments, Converter={StaticResource Not}}" />
+                <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Treatments}">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate x:DataType="vm:TreatmentRow">
+                            <Border Style="{StaticResource Card}">
+                                <VerticalStackLayout Spacing="3">
+                                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                                        <Label Grid.Column="0" Text="{Binding Weed}" FontFamily="OpenSansSemibold" FontSize="16" LineBreakMode="WordWrap" />
+                                        <Label Grid.Column="1" Text="{Binding Date}" />
+                                    </Grid>
+                                    <Label Text="{Binding Herbicide}" LineBreakMode="WordWrap" />
+                                    <Label Text="{Binding Groups}" />
+                                    <Label Text="{Binding Stage, StringFormat='Growth stage: {0}'}" IsVisible="{Binding HasStage}" LineBreakMode="WordWrap" />
+                                    <Label Text="{Binding Result}" FontFamily="OpenSansSemibold" />
+                                    <Button Text="Open" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" SemanticProperties.Description="{Binding OpenLabel}"
+                                            Command="{Binding Source={RelativeSource AncestorType={x:Type vm:SiteViewModel}}, Path=OpenTreatmentCommand}" CommandParameter="{Binding .}" />
+                                </VerticalStackLayout>
+                            </Border>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+
+                <Label Text="Site details" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                <Label Text="Name" FontFamily="OpenSansSemibold" />
+                <Entry Text="{Binding Name}" MaxLength="80" Placeholder="Site name" SemanticProperties.Hint="Site name" />
+                <Label Text="{Binding SiteNameHint}" Style="{StaticResource Secondary}" />
+                <Label Text="Notes" FontFamily="OpenSansSemibold" />
+                <Editor Text="{Binding Notes}" AutoSize="TextChanges" MaxLength="1000" MinimumHeightRequest="70" Placeholder="Notes about the site" SemanticProperties.Hint="Notes about the site" />
+                <Label Text="{Binding NotesHint}" Style="{StaticResource Secondary}" />
+                <Button Text="Save site details" Command="{Binding SaveCommand}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" />
+                <!-- Repeated here, beside the buttons that cause it -->
+                <Label Text="{Binding Message}" IsVisible="{Binding Message, Converter={StaticResource HasText}}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+                <Button Text="Delete this site" Command="{Binding DeleteCommand}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" Margin="0,0,0,16" />
+
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+    </Grid>
+
+</ContentPage>

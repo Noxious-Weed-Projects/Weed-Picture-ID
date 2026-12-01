@@ -1,0 +1,31 @@
+{
+  // Hand-maintained additions to the ITIS / USDA PLANTS name table.
+  //
+  // lookupAs: an extra spelling to search ITIS and USDA PLANTS for, used when the name printed in
+  // the KDA or federal document is spelled differently there or is filed under another name.
+  // The printed name is always kept and matched as well. Keys are weed ids or federal entry ids.
+  "lookupAs": {
+    "bur-ragweed": "Ambrosia grayi",
+    "leafy-spurge": "Euphorbia esula",
+    "fed-drymaria-arenariodes": "Drymaria arenarioides",
+    "fed-setaria-pumila-subsp-pallidefusca": "Setaria pumila ssp. pallide-fusca"
+  },
+  "lookupAsNotes": {
+    "bur-ragweed": "The KDA document prints \"Ambrosia grayii\"; ITIS and USDA PLANTS spell the accepted name Ambrosia grayi (A. Nelson) Shinners.",
+    "leafy-spurge": "The KDA document names leafy spurge Euphorbia virgata Waldst. & Kit. USDA PLANTS lists leafy spurge as Euphorbia esula L. and files Euphorbia virgata under a variety of it; ITIS accepts both as species. Both names are matched.",
+    "fed-drymaria-arenariodes": "The federal order prints \"Drymaria arenariodes\"; ITIS spells the name Drymaria arenarioides.",
+    "fed-setaria-pumila-subsp-pallidefusca": "The federal order prints \"pallidefusca\"; ITIS spells the epithet pallide-fusca."
+  },
+  // names: extra names that should lead to a regulated entry, or a correction to how a name the
+  // sources gave is treated. "uncertain": true means a match through this name is shown as
+  // "Possible match, confirm by description".
+  "names": [
+    {
+      "name": "Leuzea repens",
+      "targetId": "russian-knapweed",
+      "relation": "manual",
+      "uncertain": true,
+      "note": "Newer combination used by some checklists for Rhaponticum repens / Acroptilon repens; not listed by ITIS or USDA PLANTS."
+    }
+  ]
+}

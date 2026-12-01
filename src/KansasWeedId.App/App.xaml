@@ -1,0 +1,14 @@
+﻿<Application xmlns:local="clr-namespace:KansasWeedId.App"
+             xmlns:converters="clr-namespace:KansasWeedId.App.Converters"
+             x:Class="KansasWeedId.App.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/Styles/Colors.xaml" />
+                <ResourceDictionary Source="Resources/Styles/Styles.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+            <converters:HasTextConverter x:Key="HasText" />
+            <converters:NotConverter x:Key="Not" />
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

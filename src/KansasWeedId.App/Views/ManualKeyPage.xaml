@@ -1,0 +1,66 @@
+<ContentPage
+    x:Class="KansasWeedId.App.Views.ManualKeyPage"
+    xmlns:vm="clr-namespace:KansasWeedId.App.ViewModels"
+    x:DataType="vm:ManualKeyViewModel"
+    Title="Identify by description">
+
+    <ContentPage.Resources>
+        <DataTemplate x:Key="KeyResult" x:DataType="vm:KeyResultItem">
+            <Border Style="{StaticResource Card}" Margin="0,0,0,8">
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="{Binding CommonName}" FontFamily="OpenSansSemibold" FontSize="17" />
+                    <Label Text="{Binding ScientificName}" FontAttributes="Italic" />
+                    <Label Text="{Binding Evidence}" Style="{StaticResource DocumentText}" IsVisible="{Binding Evidence, Converter={StaticResource HasText}}" />
+                    <Label Text="{Binding NotStated}" IsVisible="{Binding HasNotStated}" />
+                    <Button Text="{Binding OpenLabel}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start"
+                            Command="{Binding Source={RelativeSource AncestorType={x:Type vm:ManualKeyViewModel}}, Path=OpenWeedCommand}" CommandParameter="{Binding .}" />
+                </VerticalStackLayout>
+            </Border>
+        </DataTemplate>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16,12" Spacing="10" MaximumWidthRequest="760" HorizontalOptions="Start">
+
+            <Label Text="For when there is no signal or the photo is poor. Choose what you can see. The list uses only what the KDA documents say in their Description sections." />
+            <Label Text="{Binding Error}" Style="{StaticResource ErrorText}" IsVisible="{Binding Error, Converter={StaticResource HasText}}" />
+
+            <Label Text="Growth form" FontFamily="OpenSansSemibold" />
+            <Picker ItemsSource="{Binding GrowthForms}" SelectedItem="{Binding SelectedGrowthForm}" SemanticProperties.Description="Growth form" />
+
+            <Label Text="Flower colour" FontFamily="OpenSansSemibold" />
+            <Picker ItemsSource="{Binding FlowerColors}" SelectedItem="{Binding SelectedFlowerColor}" SemanticProperties.Description="Flower colour" />
+
+            <Label Text="In flower this month" FontFamily="OpenSansSemibold" />
+            <Picker ItemsSource="{Binding Months}" SelectedItem="{Binding SelectedMonth}" SemanticProperties.Description="In flower this month" />
+
+            <Button Text="Clear choices" Command="{Binding ClearCommand}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" />
+
+            <Label Text="{Binding Summary}" FontFamily="OpenSansSemibold" />
+            <Border Style="{StaticResource Callout}">
+                <Label Text="{Binding NarrowsOnlyNotice}" />
+            </Border>
+
+            <Label Text="Matches" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+            <Label Text="No weed's document matches all of these choices." IsVisible="{Binding HasMatches, Converter={StaticResource Not}}" />
+            <VerticalStackLayout BindableLayout.ItemsSource="{Binding Matches}" BindableLayout.ItemTemplate="{StaticResource KeyResult}" />
+
+            <VerticalStackLayout IsVisible="{Binding HasPossible}" Spacing="6">
+                <Label Text="Cannot be ruled out" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                <Label Text="These documents do not state one of the things you chose, so the weed stays in view." />
+                <VerticalStackLayout BindableLayout.ItemsSource="{Binding Possible}" BindableLayout.ItemTemplate="{StaticResource KeyResult}" />
+            </VerticalStackLayout>
+
+            <VerticalStackLayout IsVisible="{Binding HasRuledOut}" Spacing="6">
+                <Label Text="Ruled out by the documents" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                <Label Text="The documents use their own words. A flower you would call pink may be printed as purple or rose. Check here before giving up on a weed." />
+                <Button Text="{Binding RuledOutButtonText}" Command="{Binding ToggleRuledOutCommand}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" />
+                <VerticalStackLayout IsVisible="{Binding ShowRuledOut}" BindableLayout.ItemsSource="{Binding RuledOut}" BindableLayout.ItemTemplate="{StaticResource KeyResult}" />
+            </VerticalStackLayout>
+
+            <Label Text="Source: KDA Official Control Methods, Description sections." Style="{StaticResource Secondary}" Margin="0,8,0,16" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

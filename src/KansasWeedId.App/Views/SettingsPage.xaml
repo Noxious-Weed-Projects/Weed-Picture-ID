@@ -1,0 +1,48 @@
+<ContentPage
+    x:Class="KansasWeedId.App.Views.SettingsPage"
+    xmlns:vm="clr-namespace:KansasWeedId.App.ViewModels"
+    x:DataType="vm:SettingsViewModel"
+    Title="Settings">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16,12" Spacing="14" MaximumWidthRequest="640" HorizontalOptions="Start">
+
+            <Label Text="Photo identification" Style="{StaticResource SubHeadline}" HorizontalOptions="Start" HorizontalTextAlignment="Start" SemanticProperties.HeadingLevel="Level1" />
+            <Label Text="Photos are identified by the Pl@ntNet service, which needs an API key. A key pasted here is kept in this device&apos;s secure storage." />
+            <Label Text="{Binding ApiKeyStatus}" FontFamily="OpenSansSemibold" />
+            <Label Text="Pl@ntNet API key" FontFamily="OpenSansSemibold" />
+            <Entry Text="{Binding ApiKeyInput}" Placeholder="Paste the key here" IsPassword="True" IsSpellCheckEnabled="False" IsTextPredictionEnabled="False" />
+            <FlexLayout Wrap="Wrap" Direction="Row">
+                <Button Text="Save key" Command="{Binding SaveApiKeyCommand}" Margin="0,0,10,8" />
+                <Button Text="Remove key" Command="{Binding ClearApiKeyCommand}" IsEnabled="{Binding HasApiKey}" Margin="0,0,10,8" />
+            </FlexLayout>
+
+            <Label Text="Pl@ntNet flora" FontFamily="OpenSansSemibold" />
+            <Label Text="Use &quot;all&quot; to let the service choose, or a Pl@ntNet project id." Style="{StaticResource Secondary}" />
+            <Entry Text="{Binding PlantNetProject}" Placeholder="all" IsSpellCheckEnabled="False" />
+
+            <Label Text="Reminders" Style="{StaticResource SubHeadline}" HorizontalOptions="Start" HorizontalTextAlignment="Start" SemanticProperties.HeadingLevel="Level1" />
+            <Grid ColumnDefinitions="Auto,*" ColumnSpacing="10">
+                <Switch Grid.Column="0" IsToggled="{Binding RemindersEnabled}" SemanticProperties.Description="Remind me to check a treated site" />
+                <Label Grid.Column="1" Text="Remind me to check a treated site" VerticalOptions="Center" LineBreakMode="WordWrap" />
+            </Grid>
+            <Label Text="Days after treatment to check" FontFamily="OpenSansSemibold" />
+            <Entry Text="{Binding FollowUpDays}" Keyboard="Numeric" WidthRequest="120" HorizontalOptions="Start" />
+
+            <Button Text="Save preferences" Command="{Binding SavePreferencesCommand}" HorizontalOptions="Start" />
+            <Label Text="{Binding Message}" LineBreakMode="WordWrap" />
+
+            <Label Text="Data sources" Style="{StaticResource SubHeadline}" HorizontalOptions="Start" HorizontalTextAlignment="Start" SemanticProperties.HeadingLevel="Level1" />
+            <Label Text="{Binding DataSummary}" LineBreakMode="WordWrap" />
+            <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding DataSources}">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="x:String">
+                        <Label Text="{Binding .}" Style="{StaticResource Secondary}" LineBreakMode="WordWrap" />
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,88 @@
+<ContentPage
+    x:Class="KansasWeedId.App.Views.LogPage"
+    xmlns:vm="clr-namespace:KansasWeedId.App.ViewModels"
+    x:DataType="vm:LogViewModel"
+    Title="Treatment log">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16,12" Spacing="12" MaximumWidthRequest="760" HorizontalOptions="Start">
+
+            <Label Text="Treatments are logged per site. Everything stays on this device." />
+            <Label Text="{Binding Message}" IsVisible="{Binding Message, Converter={StaticResource HasText}}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+
+            <!-- Follow-up checks whose date has come -->
+            <VerticalStackLayout Spacing="8" IsVisible="{Binding HasDueChecks}">
+                <Label Text="Follow-up checks due" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding DueChecks}">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate x:DataType="vm:DueCheckRow">
+                            <Border Style="{StaticResource Callout}">
+                                <VerticalStackLayout Spacing="4">
+                                    <Label Text="{Binding Title}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+                                    <Label Text="{Binding Detail}" LineBreakMode="WordWrap" />
+                                    <Button Text="Record the result" HorizontalOptions="Start"
+                                            Command="{Binding Source={RelativeSource AncestorType={x:Type vm:LogViewModel}}, Path=OpenCheckCommand}" CommandParameter="{Binding .}" />
+                                </VerticalStackLayout>
+                            </Border>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <!-- Reminders still open -->
+            <VerticalStackLayout Spacing="8" IsVisible="{Binding HasReminders}">
+                <Label Text="Reminders" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Reminders}">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate x:DataType="vm:ReminderRow">
+                            <Border Style="{StaticResource Card}">
+                                <VerticalStackLayout Spacing="4">
+                                    <Label Text="{Binding Title}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+                                    <Label Text="{Binding When}" />
+                                    <FlexLayout Wrap="Wrap">
+                                        <Button Text="Open" IsVisible="{Binding CanOpen}" Style="{StaticResource OutlineButton}" Margin="0,0,8,6"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:LogViewModel}}, Path=OpenReminderCommand}" CommandParameter="{Binding .}" />
+                                        <Button Text="Done" Style="{StaticResource OutlineButton}" Margin="0,0,8,6" SemanticProperties.Description="{Binding DoneLabel}"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:LogViewModel}}, Path=ReminderDoneCommand}" CommandParameter="{Binding .}" />
+                                        <Button Text="Delete" Style="{StaticResource OutlineButton}" Margin="0,0,8,6" SemanticProperties.Description="{Binding DeleteLabel}"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:LogViewModel}}, Path=DeleteReminderCommand}" CommandParameter="{Binding .}" />
+                                    </FlexLayout>
+                                </VerticalStackLayout>
+                            </Border>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+                <Label Text="{Binding NotificationNote}" Style="{StaticResource Secondary}" />
+            </VerticalStackLayout>
+
+            <!-- Sites -->
+            <Label Text="Sites" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+            <Label Text="No sites yet. Add the first one below." IsVisible="{Binding HasSites, Converter={StaticResource Not}}" />
+            <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Sites}">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="vm:SiteRow">
+                        <Border Style="{StaticResource Card}">
+                            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                                <VerticalStackLayout Grid.Column="0" Spacing="2" VerticalOptions="Center">
+                                    <Label Text="{Binding Name}" FontFamily="OpenSansSemibold" FontSize="17" LineBreakMode="WordWrap" />
+                                    <Label Text="{Binding Summary}" Style="{StaticResource Secondary}" />
+                                </VerticalStackLayout>
+                                <Button Grid.Column="1" Text="Open" Style="{StaticResource OutlineButton}" VerticalOptions="Center" SemanticProperties.Description="{Binding OpenLabel}"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:LogViewModel}}, Path=OpenSiteCommand}" CommandParameter="{Binding .}" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </VerticalStackLayout>
+
+            <Label Text="Add a site" FontFamily="OpenSansSemibold" Margin="0,8,0,0" />
+            <Entry Text="{Binding NewSiteName}" Placeholder="Site name" MaxLength="80" ReturnCommand="{Binding AddSiteCommand}" SemanticProperties.Hint="Name of the new site" />
+            <Label Text="{Binding SiteNameHint}" Style="{StaticResource Secondary}" />
+            <Button Text="Add site" Command="{Binding AddSiteCommand}" HorizontalOptions="Start" />
+            <!-- Repeated here, beside the button that causes it -->
+            <Label Text="{Binding Message}" IsVisible="{Binding Message, Converter={StaticResource HasText}}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" Margin="0,0,0,16" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,110 @@
+<ContentPage
+    x:Class="KansasWeedId.App.Views.PlanPage"
+    xmlns:vm="clr-namespace:KansasWeedId.App.ViewModels"
+    xmlns:profiles="clr-namespace:KansasWeedId.Core.Profiles;assembly=KansasWeedId.Core"
+    x:DataType="vm:PlanViewModel"
+    Title="Plan next treatment">
+
+    <Grid RowDefinitions="Auto,*">
+
+        <Border Grid.Row="0" Style="{StaticResource LabelNotice}" Margin="16,8,16,0">
+            <Label Text="{Binding LabelNotice}" Style="{StaticResource LabelNoticeText}" />
+        </Border>
+
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Padding="16,12" Spacing="10" MaximumWidthRequest="760" HorizontalOptions="Start">
+
+                <Label Text="{Binding SiteName, StringFormat='Site: {0}'}" FontFamily="OpenSansSemibold" FontSize="17" LineBreakMode="WordWrap" />
+                <Label Text="{Binding Message}" IsVisible="{Binding Message, Converter={StaticResource HasText}}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+
+                <Label Text="Weed" FontFamily="OpenSansSemibold" />
+                <Picker ItemsSource="{Binding WeedNames}" SelectedItem="{Binding SelectedWeed}" SemanticProperties.Description="Weed to plan for" />
+
+                <VerticalStackLayout Spacing="10" IsVisible="{Binding HasWeed}">
+
+                    <Border Style="{StaticResource Callout}" IsVisible="{Binding PoorPerformance}">
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="{Binding PerformanceTitle}" FontFamily="OpenSansSemibold" />
+                            <Label Text="{Binding PerformanceReason}" LineBreakMode="WordWrap" />
+                            <Label Text="{Binding PerformanceCaveat, StringFormat='App note: {0}'}" IsVisible="{Binding PerformanceCaveat, Converter={StaticResource HasText}}" Style="{StaticResource Secondary}" LineBreakMode="WordWrap" />
+                            <Button Text="Open the plan" Command="{Binding OpenPerformanceCommand}" HorizontalOptions="Start" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Label Text="Rotation" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                    <Label Text="{Binding LastLine}" LineBreakMode="WordWrap" />
+                    <Label Text="{Binding SuggestionLine}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+
+                    <VerticalStackLayout Spacing="4" IsVisible="{Binding AdviceQuote, Converter={StaticResource HasText}}">
+                        <Label Text="{Binding AdviceQuote, StringFormat='“{0}”'}" Style="{StaticResource DocumentText}" />
+                        <Label Text="{Binding AdviceAttribution}" Style="{StaticResource Secondary}" LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+
+                    <Label Text="Herbicides on this weed's KDA list" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                    <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Options}">
+                        <BindableLayout.ItemTemplate>
+                            <DataTemplate x:DataType="vm:PlanOption">
+                                <Border Style="{StaticResource Card}">
+                                    <VerticalStackLayout Spacing="4">
+                                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                                            <Label Grid.Column="0" Text="{Binding Name}" FontFamily="OpenSansSemibold" FontSize="16" LineBreakMode="WordWrap" />
+                                            <Label Grid.Column="1" Text="{Binding GroupText}" FontFamily="OpenSansSemibold" />
+                                        </Grid>
+                                        <Border Style="{StaticResource Callout}" IsVisible="{Binding IsReuse}" Padding="8,6">
+                                            <Label Text="{Binding UseText}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+                                        </Border>
+                                        <Label Text="{Binding UseText}" IsVisible="{Binding IsReuse, Converter={StaticResource Not}}" LineBreakMode="WordWrap" />
+                                        <Label Text="{Binding Note, StringFormat='App note: {0}'}" IsVisible="{Binding HasNote}" Style="{StaticResource Secondary}" LineBreakMode="WordWrap" />
+                                        <Label Text="{Binding CostShare}" IsVisible="{Binding CostShare, Converter={StaticResource HasText}}" Style="{StaticResource Secondary}" />
+                                        <Button Text="Record a treatment with this" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" SemanticProperties.Description="{Binding RecordLabel}"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:PlanViewModel}}, Path=RecordCommand}" CommandParameter="{Binding .}" />
+                                    </VerticalStackLayout>
+                                </Border>
+                            </DataTemplate>
+                        </BindableLayout.ItemTemplate>
+                    </VerticalStackLayout>
+                    <Label Text="{Binding ListSource}" Style="{StaticResource Secondary}" />
+                    <Button Text="Open the weed's chemical control tab" Command="{Binding OpenProfileCommand}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" LineBreakMode="WordWrap" />
+
+                    <!-- Timing: only what the documents say -->
+                    <Label Text="Spray timing" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                    <Label Text="{Binding TimingMessage}" IsVisible="{Binding TimingMessage, Converter={StaticResource HasText}}" FontFamily="OpenSansSemibold" />
+                    <Label Text="{Binding DocumentTiming}" IsVisible="{Binding DocumentTiming, Converter={StaticResource HasText}}" Style="{StaticResource DocumentText}" />
+                    <VerticalStackLayout Spacing="8" IsVisible="{Binding TimingSource, Converter={StaticResource HasText}}">
+                        <Label Text="{Binding RatesNotice}" LineBreakMode="WordWrap" />
+                        <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Timing}">
+                            <BindableLayout.ItemTemplate>
+                                <DataTemplate x:DataType="profiles:TimingLine">
+                                    <Border Style="{StaticResource Card}">
+                                        <VerticalStackLayout Spacing="4">
+                                            <Label Text="{Binding ActiveIngredients}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+                                            <Label Text="{Binding ProductAndRate}" LineBreakMode="WordWrap" />
+                                            <Label Text="{Binding Comments}" Style="{StaticResource DocumentText}" />
+                                            <Label Text="{Binding NotOnKdaList}" IsVisible="{Binding HasNotOnKdaList}" LineBreakMode="WordWrap" />
+                                            <Label Text="{Binding PageReference}" Style="{StaticResource Secondary}" />
+                                        </VerticalStackLayout>
+                                    </Border>
+                                </DataTemplate>
+                            </BindableLayout.ItemTemplate>
+                        </VerticalStackLayout>
+                        <Label Text="{Binding UncoveredHerbicides}" IsVisible="{Binding UncoveredHerbicides, Converter={StaticResource HasText}}" LineBreakMode="WordWrap" />
+                        <Label Text="{Binding TimingSource}" Style="{StaticResource Secondary}" LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+
+                    <!-- A reminder for a spray date: offered only when timing is loaded for this weed -->
+                    <VerticalStackLayout Spacing="8" IsVisible="{Binding HasTiming}">
+                        <Label Text="Reminder for a spray date" FontFamily="OpenSansSemibold" Margin="0,6,0,0" />
+                        <Label Text="{Binding SprayWindowNote}" LineBreakMode="WordWrap" />
+                        <DatePicker Date="{Binding SprayDate}" HorizontalOptions="Start" SemanticProperties.Description="Spray date to be reminded of" />
+                        <Button Text="Remind me on this date" Command="{Binding AddSprayReminderCommand}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" />
+                        <Label Text="{Binding SprayMessage}" IsVisible="{Binding SprayMessage, Converter={StaticResource HasText}}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+
+                    <Button Text="Record a treatment" Command="{Binding RecordCommand}" HorizontalOptions="Start" Margin="0,8,0,16" />
+
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+
+</ContentPage>

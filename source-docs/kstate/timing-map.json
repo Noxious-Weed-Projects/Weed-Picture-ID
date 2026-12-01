@@ -1,0 +1,30 @@
+{
+  // How the importer reads the K-State guide. Edit this file, not code, when a new edition
+  // renames a table or when a guide heading should be shown for a weed.
+  "title": "2026 Chemical Weed Control for Field Crops, Pastures, Rangeland, and Noncropland",
+  "citation": "2026 Chemical Weed Control for Field Crops, Pastures, Rangeland, and Noncropland, Kansas State University, January 2026. Report of Progress 1194 (SRP1194). Contribution no. 26-035-S from the Kansas Agricultural Experiment Station.",
+  // Column headings and footnotes of the guide's herbicide tables, exactly as printed. The header
+  // cells span several lines in the PDF, so they are entered here; the importer checks that the
+  // footnotes still occur in the guide. The small raised 1 and 2 in the headings point to the footnotes.
+  "productHeading": "Formulated product/acre",
+  "activeIngredientHeading": "Herbicide and lb active ingredient needed/acre",
+  "commentsHeading": "Comments and limitations",
+  "footnotes": [
+    "1 Numbers in parentheses indicate herbicide site of action; see p. 3 for more information. Products often are available in several formulations or brand names, and label information may vary. Refer to the Names, Toxicities, and Persistence table, p. 11.",
+    "2 See product label for complete use instructions and restrictions."
+  ],
+  "tables": [
+    { "title": "Herbicides for Noxious Weeds", "weedColumn": false },
+    { "title": "Herbicides for Rangeland Weeds", "weedColumn": true }
+  ],
+  // Guide headings that do not contain a weed's own common name. A heading with no entry here is
+  // matched only if it contains the weed's common name, so generic rows such as "Thistles" are
+  // never attached to bull thistle or musk thistle.
+  "headingMap": {
+    "Common and cutleaf teasel": [ "common-teasel", "cutleaf-teasel" ],
+    "Old World Bluestems": [ "caucasian-bluestem" ]
+  },
+  // The guide splits words at line ends ("appli-" / "cation"). A hyphen at a line end is dropped
+  // unless the word start is listed here ("restricted-" / "use" keeps its hyphen).
+  "keepLineEndHyphenAfter": [ "non", "restricted", "flat", "mid", "full", "pre", "post", "cool", "warm", "broad" ]
+}

@@ -1,0 +1,74 @@
+<ContentPage
+    x:Class="KansasWeedId.App.Views.PerformancePage"
+    xmlns:vm="clr-namespace:KansasWeedId.App.ViewModels"
+    xmlns:profiles="clr-namespace:KansasWeedId.Core.Profiles;assembly=KansasWeedId.Core"
+    x:DataType="vm:PerformanceViewModel"
+    Title="Suspected poor herbicide performance">
+
+    <Grid RowDefinitions="Auto,*">
+
+    <!-- This screen names the herbicide groups already tried, so the label notice stays on it -->
+    <Border Grid.Row="0" Style="{StaticResource LabelNotice}" Margin="16,8,16,0">
+        <Label Text="{Binding LabelNotice}" Style="{StaticResource LabelNoticeText}" />
+    </Border>
+
+    <ScrollView Grid.Row="1">
+        <VerticalStackLayout Padding="16,12" Spacing="12" MaximumWidthRequest="760" HorizontalOptions="Start">
+
+            <Label Text="{Binding Message}" IsVisible="{Binding Message, Converter={StaticResource HasText}}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+
+            <VerticalStackLayout Spacing="12" IsVisible="{Binding IsLoaded}">
+
+                <Border Style="{StaticResource Callout}">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="{Binding Title}" FontFamily="OpenSansSemibold" FontSize="20" SemanticProperties.HeadingLevel="Level1" />
+                        <Label Text="{Binding Heading}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+                        <Label Text="{Binding Reason}" LineBreakMode="WordWrap" />
+                        <Label Text="{Binding GroupCaveat, StringFormat='App note: {0}'}" IsVisible="{Binding GroupCaveat, Converter={StaticResource HasText}}" Style="{StaticResource Secondary}" LineBreakMode="WordWrap" />
+                        <Label Text="{Binding NotADiagnosis}" LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <Border Style="{StaticResource Card}" IsVisible="{Binding Triggered}">
+                    <Label Text="{Binding Contact}" FontFamily="OpenSansSemibold" FontSize="16" LineBreakMode="WordWrap" />
+                </Border>
+
+                <Label Text="{Binding WordingNote}" Style="{StaticResource Secondary}" LineBreakMode="WordWrap" />
+
+                <VerticalStackLayout Spacing="6" IsVisible="{Binding CombiningRule, Converter={StaticResource HasText}}">
+                    <Label Text="The document's rule on combining methods" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                    <Label Text="{Binding CombiningRule}" Style="{StaticResource DocumentText}" />
+                </VerticalStackLayout>
+                <Label Text="{Binding NoCombiningRule, StringFormat='App note: {0}'}" IsVisible="{Binding NoCombiningRule, Converter={StaticResource HasText}}" Style="{StaticResource Secondary}" LineBreakMode="WordWrap" />
+
+                <VerticalStackLayout Spacing="12" BindableLayout.ItemsSource="{Binding Sections}">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate x:DataType="vm:PlanSection">
+                            <VerticalStackLayout Spacing="8">
+                                <Label Text="{Binding Heading}" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                                <Label Text="{Binding Empty, StringFormat='App note: {0}'}" IsVisible="{Binding IsEmpty}" Style="{StaticResource Secondary}" LineBreakMode="WordWrap" />
+                                <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Paragraphs}">
+                                    <BindableLayout.ItemTemplate>
+                                        <DataTemplate x:DataType="profiles:DocParagraph">
+                                            <VerticalStackLayout Spacing="4">
+                                                <Label Text="{Binding Text}" Style="{StaticResource DocumentText}" />
+                                                <Label Text="{Binding Note, StringFormat='App note: {0}'}" IsVisible="{Binding HasNote}" Style="{StaticResource Secondary}" LineBreakMode="WordWrap" />
+                                            </VerticalStackLayout>
+                                        </DataTemplate>
+                                    </BindableLayout.ItemTemplate>
+                                </VerticalStackLayout>
+                            </VerticalStackLayout>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+
+                <Label Text="{Binding SourceLine}" Style="{StaticResource Secondary}" />
+                <Label Text="{Binding AlwaysAvailable}" Style="{StaticResource Secondary}" LineBreakMode="WordWrap" />
+                <Button Text="Open the weed's profile" Command="{Binding OpenProfileCommand}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" Margin="0,0,0,16" />
+
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+    </Grid>
+
+</ContentPage>

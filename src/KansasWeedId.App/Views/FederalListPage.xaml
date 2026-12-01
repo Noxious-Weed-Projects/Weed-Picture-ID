@@ -1,0 +1,51 @@
+<ContentPage
+    x:Class="KansasWeedId.App.Views.FederalListPage"
+    xmlns:vm="clr-namespace:KansasWeedId.App.ViewModels"
+    x:DataType="vm:FederalListViewModel"
+    Title="Federal quarantine list">
+
+    <Grid RowDefinitions="Auto,*" Padding="16,8,16,0" RowSpacing="6">
+
+        <VerticalStackLayout Grid.Row="0" Spacing="4">
+            <Label Text="Find an entry by name" FontFamily="OpenSansSemibold" />
+            <Entry Text="{Binding SearchText}" Placeholder="Scientific or common name" IsSpellCheckEnabled="False" ClearButtonVisibility="WhileEditing" />
+        </VerticalStackLayout>
+
+        <CollectionView Grid.Row="1" ItemsSource="{Binding Entries}" SelectionMode="Single" SelectedItem="{Binding SelectedEntry, Mode=TwoWay}">
+            <CollectionView.Header>
+                <VerticalStackLayout Spacing="8" Padding="0,8,0,4">
+                    <ActivityIndicator IsRunning="{Binding IsLoading}" IsVisible="{Binding IsLoading}" HorizontalOptions="Start" />
+                    <Label Text="{Binding Error}" Style="{StaticResource ErrorText}" IsVisible="{Binding Error, Converter={StaticResource HasText}}" />
+
+                    <Border Style="{StaticResource LabelNotice}">
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="Movement prohibited" Style="{StaticResource LabelNoticeText}" />
+                            <Label Text="{Binding Prohibition}" Style="{StaticResource DocumentText}" />
+                        </VerticalStackLayout>
+                    </Border>
+                    <Label Text="{Binding NoControlMethods}" />
+                    <Label Text="{Binding ReportAdvice}" />
+                    <Label Text="No entry in the list matches that name." IsVisible="{Binding NothingFound}" Margin="0,8" />
+                </VerticalStackLayout>
+            </CollectionView.Header>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="vm:FederalListItem">
+                    <VerticalStackLayout Padding="0,2">
+                        <Label Text="{Binding GroupHeading}" IsVisible="{Binding HasGroupHeading}" Style="{StaticResource SectionHeading}" Margin="0,10,0,2" SemanticProperties.HeadingLevel="Level2" />
+                        <VerticalStackLayout Spacing="2" Padding="0,8" MinimumHeightRequest="48">
+                            <Label Text="{Binding Name}" FontAttributes="Italic" FontSize="16" />
+                            <Label Text="{Binding CommonNames}" IsVisible="{Binding CommonNames, Converter={StaticResource HasText}}" />
+                            <Label Text="{Binding RankText}" Style="{StaticResource Secondary}" />
+                        </VerticalStackLayout>
+                    </VerticalStackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+
+            <CollectionView.Footer>
+                <Label Text="{Binding SourceLine}" Style="{StaticResource Secondary}" Margin="0,12,0,16" />
+            </CollectionView.Footer>
+        </CollectionView>
+    </Grid>
+
+</ContentPage>

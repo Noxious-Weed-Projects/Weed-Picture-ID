@@ -1,0 +1,29 @@
+<Shell
+    x:Class="KansasWeedId.App.AppShell"
+    xmlns:views="clr-namespace:KansasWeedId.App.Views"
+    Title="Kansas Weed ID">
+
+    <TabBar>
+        <ShellContent
+            Title="Identify"
+            ContentTemplate="{DataTemplate views:IdentifyPage}"
+            Route="identify" />
+        <ShellContent
+            Title="Weeds"
+            ContentTemplate="{DataTemplate views:WeedsPage}"
+            Route="weeds" />
+        <ShellContent
+            Title="Log"
+            ContentTemplate="{DataTemplate views:LogPage}"
+            Route="log" />
+        <ShellContent
+            Title="Sightings"
+            ContentTemplate="{DataTemplate views:SightingsPage}"
+            Route="sightings" />
+        <ShellContent
+            Title="Settings"
+            ContentTemplate="{DataTemplate views:SettingsPage}"
+            Route="settings" />
+    </TabBar>
+
+</Shell>
