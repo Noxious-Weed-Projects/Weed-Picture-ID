@@ -1,0 +1,59 @@
+<ContentPage
+    x:Class="KansasWeedId.App.Views.FederalEntryPage"
+    xmlns:vm="clr-namespace:KansasWeedId.App.ViewModels"
+    x:DataType="vm:FederalEntryViewModel"
+    Title="Federal quarantine entry">
+
+    <ContentPage.Resources>
+        <DataTemplate x:Key="Line" x:DataType="x:String">
+            <Label Text="{Binding .}" />
+        </DataTemplate>
+        <DataTemplate x:Key="ItalicLine" x:DataType="x:String">
+            <Label Text="{Binding .}" FontAttributes="Italic" />
+        </DataTemplate>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16,12" Spacing="12" MaximumWidthRequest="760" HorizontalOptions="Start">
+
+            <Label Text="{Binding Error}" Style="{StaticResource ErrorText}" IsVisible="{Binding Error, Converter={StaticResource HasText}}" />
+
+            <VerticalStackLayout Spacing="12" IsVisible="{Binding HasEntry}">
+                <Label Text="{Binding Title}" Style="{StaticResource Headline}" FontAttributes="Italic" HorizontalOptions="Start" HorizontalTextAlignment="Start" SemanticProperties.HeadingLevel="Level1" />
+                <Label Text="{Binding CommonNames}" IsVisible="{Binding HasCommonNames}" FontSize="16" />
+                <Border Style="{StaticResource Badge}" HorizontalOptions="Start">
+                    <Label Text="Federal quarantine" Style="{StaticResource BadgeText}" />
+                </Border>
+                <Label Text="{Binding GroupTitle}" Style="{StaticResource Secondary}" />
+                <Label Text="{Binding RankText}" Style="{StaticResource Secondary}" />
+                <Label Text="{Binding AsPrinted, StringFormat='As printed in the order: {0}'}" Style="{StaticResource Secondary}" />
+
+                <Border Style="{StaticResource LabelNotice}">
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="Movement prohibited" Style="{StaticResource LabelNoticeText}" />
+                        <Label Text="{Binding Prohibition}" Style="{StaticResource DocumentText}" />
+                    </VerticalStackLayout>
+                </Border>
+                <Label Text="{Binding RegulatedArticles}" Style="{StaticResource DocumentText}" IsVisible="{Binding RegulatedArticles, Converter={StaticResource HasText}}" />
+
+                <Label Text="{Binding NoControlMethods}" />
+
+                <Label Text="Report to KDA" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                <Label Text="{Binding ReportAdvice}" />
+                <VerticalStackLayout Spacing="4" IsVisible="{Binding HasLetterhead}">
+                    <Label Text="{Binding LetterheadCaption}" Style="{StaticResource Secondary}" />
+                    <VerticalStackLayout Spacing="2" BindableLayout.ItemsSource="{Binding Letterhead}" BindableLayout.ItemTemplate="{StaticResource Line}" />
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Spacing="6" IsVisible="{Binding HasExceptions}">
+                    <Label Text="{Binding ExceptionsHeading}" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                    <VerticalStackLayout Spacing="2" BindableLayout.ItemsSource="{Binding Exceptions}" BindableLayout.ItemTemplate="{StaticResource ItalicLine}" />
+                </VerticalStackLayout>
+
+                <Label Text="{Binding SourceLine}" Style="{StaticResource Secondary}" Margin="0,8,0,16" />
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

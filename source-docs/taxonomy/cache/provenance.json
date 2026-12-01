@@ -1,0 +1,11 @@
+{
+  "retrievedUtc": "2026-12-01T05:17:50Z",
+  "itis": {
+    "service": "https://www.itis.gov/ITISWebService/jsonservice/",
+    "citation": "https://www.itis.gov/citation.html"
+  },
+  "usdaPlants": {
+    "checklistUrl": "https://plants.sc.egov.usda.gov/DocumentLibrary/Txt/plantlst.txt",
+    "sha256": "2a08310dfc2fd33dd441e935ed169ab680bcea367e7bb5fb6c11d450d0c0d0bf"
+  }
+}

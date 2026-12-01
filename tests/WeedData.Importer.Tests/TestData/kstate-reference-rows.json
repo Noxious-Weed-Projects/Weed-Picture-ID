@@ -1,0 +1,1308 @@
+{
+ "publication": "2026 Chemical Weed Control for Field Crops, Pastures, Rangeland, and Noncropland. Report of Progress 1194 (cover); SRP1194, January 2026 (back cover). Kansas State University Agricultural Experiment Station and Cooperative Extension Service. Contribution no. 26-035-S from the Kansas Agricultural Experiment Station.",
+ "columnHeaders": {
+  "noxious": [
+   "Formulated product/acre1",
+   "Herbicide and lb active ingredient needed/acre",
+   "Comments and limitations2"
+  ],
+  "rangeland": [
+   "Weeds",
+   "Formulated product/acre1",
+   "Herbicide and lb active ingredient needed/acre",
+   "Comments and limitations2"
+  ]
+ },
+ "columnHeaderNote": "The trailing 1 and 2 are superscript footnote markers fused to the header words. Header lines are bottom-aligned: 'Herbicide and' sits one line above 'Formulated'.",
+ "tableTitles": {
+  "noxious": "Herbicides for Noxious Weeds",
+  "rangeland": "Herbicides for Rangeland Weeds"
+ },
+ "footnotes": [
+  "1 Numbers in parentheses indicate herbicide site of action; see p. 3 for more information. Products often are available in several formulations or brand names, and label information may vary. Refer to the Names, Toxicities, and Persistence table, p. 11.",
+  "2 See product label for complete use instructions and restrictions."
+ ],
+ "footnoteNote": "Footnote 1 is printed on two lines (break after 'may vary.'); markers are superscripts. Same two footnotes on every page examined.",
+ "introParagraphPrinted149": "This table lists alternative herbicides that are registered for use on bur ragweed, field bindweeed, johnsongrass, musk thistle, and sericea lespedeza. Other products are registered for use to control noxious weeds but are not included in this publication. For information on herbicides registered for use on hoary cress, hogpotato (pignut), kudzu, leafy spurge, quackgrass, and Russian knapweed, contact your K-State Research and Extension Office; the Plant Health Division, Kansas Department of Agriculture, Manhattan; or your county Noxious Weed Office.",
+ "introNote": "Printed 'bindweeed' (typo, kept). The paragraph does not mention Canada thistle. It spans all three columns and sits below an EMPTY grey band (no text) that follows the header row on printed p.149 only.",
+ "rowCounts": {
+  "Common and cutleaf teasel": 5,
+  "Old World Bluestems": 2,
+  "BUR RAGWEED (WOOLLY LEAF BURSAGE)": 5,
+  "CANADA THISTLE": 8,
+  "FIELD BINDWEED": 10,
+  "JOHNSONGRASS": 9,
+  "MUSK THISTLE": 14,
+  "SERICEA LESPEDEZA": 7
+ },
+ "rows": [
+  {
+   "weedHeadingAsPrinted": "Common and cutleaf teasel",
+   "printedPage": 136,
+   "pdfPage": 138,
+   "rowIndexWithinWeed": 1,
+   "productCell": "1.5 to 2.1 pint GrazonNext HL",
+   "activeIngredientCell": "Aminopyralid (4) + 2,4-D (4) 0.06 to 0.11 + 0.52 to 0.87",
+   "comments": "Apply in the spring prior to bolting.",
+   "productCellLines": [
+    "1.5 to 2.1 pint",
+    "GrazonNext HL"
+   ],
+   "activeIngredientCellLines": [
+    "Aminopyralid (4) +",
+    "2,4-D (4)",
+    "0.06 to 0.11 +",
+    "0.52 to 0.87"
+   ],
+   "rowTopPt": 120.7,
+   "rowBottomPt": 164.4,
+   "bandHeadingAsPrinted": "ANNUAL AND BIENNIAL WEEDS",
+   "weedCellAsPrinted": "Common and cutleaf teasel",
+   "weedCellLines": [
+    "Common and",
+    "cutleaf teasel"
+   ],
+   "note": "Weed cell wraps onto two lines: 'Common and' / 'cutleaf teasel'. First row group under the band ANNUAL AND BIENNIAL WEEDS on printed p.136."
+  },
+  {
+   "weedHeadingAsPrinted": "Common and cutleaf teasel",
+   "printedPage": 136,
+   "pdfPage": 138,
+   "rowIndexWithinWeed": 2,
+   "productCell": "4 to 6 pint Grazon P+D",
+   "activeIngredientCell": "Picloram (4) + 2,4-D (4) 0.27 to 0.41 + 1.0 to 1.5",
+   "comments": "Apply to rosettes or early bolted plants in the spring.",
+   "productCellLines": [
+    "4 to 6 pint",
+    "Grazon P+D"
+   ],
+   "activeIngredientCellLines": [
+    "Picloram (4) +",
+    "2,4-D (4)",
+    "0.27 to 0.41 +",
+    "1.0 to 1.5"
+   ],
+   "rowTopPt": 174.7,
+   "rowBottomPt": 218.3,
+   "bandHeadingAsPrinted": "ANNUAL AND BIENNIAL WEEDS",
+   "weedCellAsPrinted": "",
+   "weedCellLines": [],
+   "note": "Weed cell is blank on this row; the weed name is printed only on the first row of the group and applies to the rows below it until the next non-blank weed cell."
+  },
+  {
+   "weedHeadingAsPrinted": "Common and cutleaf teasel",
+   "printedPage": 136,
+   "pdfPage": 138,
+   "rowIndexWithinWeed": 3,
+   "productCell": "4 to 7 fl oz Milestone",
+   "activeIngredientCell": "Aminopyralid (4) 0.063 to 0.11",
+   "comments": "Apply in the spring while plants are actively growing.",
+   "productCellLines": [
+    "4 to 7 fl oz",
+    "Milestone"
+   ],
+   "activeIngredientCellLines": [
+    "Aminopyralid (4)",
+    "0.063 to 0.11"
+   ],
+   "rowTopPt": 228.6,
+   "rowBottomPt": 250.7,
+   "bandHeadingAsPrinted": "ANNUAL AND BIENNIAL WEEDS",
+   "weedCellAsPrinted": "",
+   "weedCellLines": [],
+   "note": "Weed cell is blank on this row; the weed name is printed only on the first row of the group and applies to the rows below it until the next non-blank weed cell."
+  },
+  {
+   "weedHeadingAsPrinted": "Common and cutleaf teasel",
+   "printedPage": 136,
+   "pdfPage": 138,
+   "rowIndexWithinWeed": 4,
+   "productCell": "8 to 12 oz Plateau",
+   "activeIngredientCell": "Imazapic (2) 0.125 to 0.188",
+   "comments": "Follow label for timing, additives, and precautions.",
+   "productCellLines": [
+    "8 to 12 oz",
+    "Plateau"
+   ],
+   "activeIngredientCellLines": [
+    "Imazapic (2)",
+    "0.125 to 0.188"
+   ],
+   "rowTopPt": 260.9,
+   "rowBottomPt": 283.0,
+   "bandHeadingAsPrinted": "ANNUAL AND BIENNIAL WEEDS",
+   "weedCellAsPrinted": "",
+   "weedCellLines": [],
+   "note": "Weed cell is blank on this row; the weed name is printed only on the first row of the group and applies to the rows below it until the next non-blank weed cell."
+  },
+  {
+   "weedHeadingAsPrinted": "Common and cutleaf teasel",
+   "printedPage": 136,
+   "pdfPage": 138,
+   "rowIndexWithinWeed": 5,
+   "productCell": "0.15 to 0.3 pint Stinger HL",
+   "activeIngredientCell": "Clopyralid (4) 0.094 to 0.188",
+   "comments": "Apply higher rate for heavy infestations or when growing conditions are less favorable.",
+   "productCellLines": [
+    "0.15 to 0.3 pint",
+    "Stinger HL"
+   ],
+   "activeIngredientCellLines": [
+    "Clopyralid (4)",
+    "0.094 to 0.188"
+   ],
+   "rowTopPt": 293.2,
+   "rowBottomPt": 315.3,
+   "bandHeadingAsPrinted": "ANNUAL AND BIENNIAL WEEDS",
+   "weedCellAsPrinted": "",
+   "weedCellLines": [],
+   "note": "Weed cell is blank on this row; the weed name is printed only on the first row of the group and applies to the rows below it until the next non-blank weed cell."
+  },
+  {
+   "weedHeadingAsPrinted": "Old World Bluestems",
+   "printedPage": 138,
+   "pdfPage": 140,
+   "rowIndexWithinWeed": 1,
+   "productCell": "1 to 2 pt Arsenal",
+   "activeIngredientCell": "Imazapyr (2) 0.25 to 0.5",
+   "comments": "Apply when Old World Bluestem is actively growing. For lower rate, 2 applications per year may be necessary about 8 weeks apart. Add a non-ionic surfactant. For spot treatment use 1 to 2 pt in 25 gal of water. At the recommended rates, Arsenal is selective with most native grasses and forbs surviving treatment. Buffalograss and blue grama are sensitive. Treatment is more effective when old growth has been removed through burning, mowing, or grazing.",
+   "productCellLines": [
+    "1 to 2 pt",
+    "Arsenal"
+   ],
+   "activeIngredientCellLines": [
+    "Imazapyr (2)",
+    "0.25 to 0.5"
+   ],
+   "rowTopPt": 175.7,
+   "rowBottomPt": 251.7,
+   "bandHeadingAsPrinted": "PERENNIAL WEEDS",
+   "weedCellAsPrinted": "Old World Bluestems",
+   "weedCellLines": [
+    "Old World",
+    "Bluestems"
+   ],
+   "note": "Weed cell wraps onto two lines: 'Old World' / 'Bluestems'. The band heading PERENNIAL WEEDS on printed p.138 is a repeated continuation heading (band began on p.136). The row above (NovaGraz) has a blank weed cell and belongs to a weed group continued from printed p.137, not to Old World Bluestems."
+  },
+  {
+   "weedHeadingAsPrinted": "Old World Bluestems",
+   "printedPage": 138,
+   "pdfPage": 140,
+   "rowIndexWithinWeed": 2,
+   "productCell": "1.8 to 2.67 qt of 4.5 lb ae/gal Glyphosate",
+   "activeIngredientCell": "Glyphosate (9) 2.0 to 3.0 lb ae",
+   "comments": "Use higher rate if dry soil conditions exist. Apply when Old World Bluestem is actively growing, preferably prior to seed production. Add a non-ionic surfactant. For spot treatment use 4 to 6 pt in 25 gal of water. Check the glyphosate label to determine use on rangeland and pasture. Glyphosate is a non-selective herbicide and will damage most green growing plants. Treatment is more effective when old growth has been removed through burning, mowing, or grazing.",
+   "productCellLines": [
+    "1.8 to 2.67 qt",
+    "of 4.5 lb ae/gal",
+    "Glyphosate"
+   ],
+   "activeIngredientCellLines": [
+    "Glyphosate (9)",
+    "2.0 to 3.0 lb ae"
+   ],
+   "rowTopPt": 263.0,
+   "rowBottomPt": 339.1,
+   "bandHeadingAsPrinted": "PERENNIAL WEEDS",
+   "weedCellAsPrinted": "",
+   "weedCellLines": [],
+   "note": "Weed cell is blank on this row; the weed name is printed only on the first row of the group and applies to the rows below it until the next non-blank weed cell."
+  },
+  {
+   "weedHeadingAsPrinted": "BUR RAGWEED (WOOLLY LEAF BURSAGE)",
+   "printedPage": 149,
+   "pdfPage": 151,
+   "rowIndexWithinWeed": 1,
+   "productCell": "2 qt of 4 lb/gal 2,4-D LVE",
+   "activeIngredientCell": "2,4-D LVE (4) 2.0",
+   "comments": "Apply during fallow period to actively growing plants at bud stage. Provides seasonal suppression only.",
+   "productCellLines": [
+    "2 qt of 4 lb/gal",
+    "2,4-D LVE"
+   ],
+   "activeIngredientCellLines": [
+    "2,4-D LVE (4)",
+    "2.0"
+   ],
+   "rowTopPt": 199.2,
+   "rowBottomPt": 221.3
+  },
+  {
+   "weedHeadingAsPrinted": "BUR RAGWEED (WOOLLY LEAF BURSAGE)",
+   "printedPage": 149,
+   "pdfPage": 151,
+   "rowIndexWithinWeed": 2,
+   "productCell": "1 qt Dicamba",
+   "activeIngredientCell": "Dicamba (4) 1.0",
+   "comments": "Apply as broadcast or spot treatment to actively growing plants after crop harvest and before killing frost. See label for cropping limitations. For use on pastures, rangeland, and noncropland. For suppression and top growth control. Can injure cool-season grasses.",
+   "productCellLines": [
+    "1 qt",
+    "Dicamba"
+   ],
+   "activeIngredientCellLines": [
+    "Dicamba (4)",
+    "1.0"
+   ],
+   "rowTopPt": 232.5,
+   "rowBottomPt": 265.4
+  },
+  {
+   "weedHeadingAsPrinted": "BUR RAGWEED (WOOLLY LEAF BURSAGE)",
+   "printedPage": 149,
+   "pdfPage": 151,
+   "rowIndexWithinWeed": 3,
+   "productCell": "1 pt Dicamba + 1 qt of 4 lb/gal 2,4-D LVE",
+   "activeIngredientCell": "Dicamba (4) + 2,4-D (4) 0.5 + 1.0",
+   "comments": "For best control of bur ragweed, apply to regrowth in late summer or fall.",
+   "productCellLines": [
+    "1 pt",
+    "Dicamba +",
+    "1 qt of 4 lb/gal",
+    "2,4-D LVE"
+   ],
+   "activeIngredientCellLines": [
+    "Dicamba (4) +",
+    "2,4-D (4)",
+    "0.5 + 1.0"
+   ],
+   "rowTopPt": 276.6,
+   "rowBottomPt": 320.2
+  },
+  {
+   "weedHeadingAsPrinted": "BUR RAGWEED (WOOLLY LEAF BURSAGE)",
+   "printedPage": 149,
+   "pdfPage": 151,
+   "rowIndexWithinWeed": 4,
+   "productCell": "1 to 2 qt of 3 lb ae/gal Glyphosate + 1 pt Dicamba",
+   "activeIngredientCell": "Glyphosate (9) + Dicamba (4) 0.75 to 1.5 lb ae + 0.5",
+   "comments": "Glyphosate products differ in concentration and adjuvant requirements. Refer to specific product labels for rate and adjuvant recommendations. Apply when plants are producing new growth initiated by moisture for at least 2 weeks and when plants are at or beyond flowering.",
+   "productCellLines": [
+    "1 to 2 qt",
+    "of 3 lb ae/gal",
+    "Glyphosate +",
+    "1 pt Dicamba"
+   ],
+   "activeIngredientCellLines": [
+    "Glyphosate (9) +",
+    "Dicamba (4)",
+    "0.75 to 1.5 lb ae + 0.5"
+   ],
+   "rowTopPt": 331.6,
+   "rowBottomPt": 375.2
+  },
+  {
+   "weedHeadingAsPrinted": "BUR RAGWEED (WOOLLY LEAF BURSAGE)",
+   "printedPage": 149,
+   "pdfPage": 151,
+   "rowIndexWithinWeed": 5,
+   "productCell": "1 pt Tordon 22K + 1 qt of 4 lb/gal 2,4-D",
+   "activeIngredientCell": "Picloram (4) + 2,4-D (4) 0.25 + 1.0",
+   "comments": "Tordon 22K is a restricted-use pesticide. For use in pastures, rangeland, noncropland, and fallow. Apply when bur ragweed is flowering or in the fall. Allow a minimum of 60 days between application of Tordon and planting wheat. Do not plant susceptible broadleaf crops for 36 months or more after application.",
+   "productCellLines": [
+    "1 pt",
+    "Tordon 22K +",
+    "1 qt of 4 lb/gal",
+    "2,4-D"
+   ],
+   "activeIngredientCellLines": [
+    "Picloram (4) +",
+    "2,4-D (4)",
+    "0.25 + 1.0"
+   ],
+   "rowTopPt": 386.5,
+   "rowBottomPt": 430.2
+  },
+  {
+   "weedHeadingAsPrinted": "CANADA THISTLE",
+   "printedPage": 149,
+   "pdfPage": 151,
+   "rowIndexWithinWeed": 1,
+   "productCell": "2 to 3.3 oz Chaparral",
+   "activeIngredientCell": "Aminopyralid (4) + Metsulfuron (2) 0.076 to 0.127 + 0.012 to 0.019",
+   "comments": "Use for broadcast or spot treatment in rangeland, pastures and CRP. Apply in spring or summer to fully emerged plants. Can be applied in fall prior to killing frost.",
+   "productCellLines": [
+    "2 to 3.3 oz",
+    "Chaparral"
+   ],
+   "activeIngredientCellLines": [
+    "Aminopyralid (4) +",
+    "Metsulfuron (2)",
+    "0.076 to 0.127 +",
+    "0.012 to 0.019"
+   ],
+   "rowTopPt": 464.0,
+   "rowBottomPt": 507.6
+  },
+  {
+   "weedHeadingAsPrinted": "CANADA THISTLE",
+   "printedPage": 149,
+   "pdfPage": 151,
+   "rowIndexWithinWeed": 2,
+   "productCell": "2 to 4 pt Curtail",
+   "activeIngredientCell": "Clopyralid (4) + 2,4-D (4) 10.2 to 0.4 + 1.6 to 3.2",
+   "comments": "Use the 2 pt rate in small grains and higher rates in fallow, CRP, and noncropland. Apply after small grains have 4 leaves and 2 tillers until early jointing. Treat Canada thistle after it is 4 inches in diameter or height but before the bud stage. The best control is obtained with treatment during the rosette to early bolting stages of growth. Do not harvest hay from treated grain fields. Note rotation guidelines on label.",
+   "productCellLines": [
+    "2 to 4 pt",
+    "Curtail"
+   ],
+   "activeIngredientCellLines": [
+    "Clopyralid (4) +",
+    "2,4-D (4)",
+    "10.2 to 0.4 +",
+    "1.6 to 3.2"
+   ],
+   "rowTopPt": 518.9,
+   "rowBottomPt": 573.4,
+   "note": "Active-ingredient rate line is printed '10.2 to 0.4 +' (apparent typo in the publication; kept verbatim)."
+  },
+  {
+   "weedHeadingAsPrinted": "CANADA THISTLE",
+   "printedPage": 149,
+   "pdfPage": 151,
+   "rowIndexWithinWeed": 3,
+   "productCell": "1 qt Dicamba",
+   "activeIngredientCell": "Dicamba (4) 1.0",
+   "comments": "For use in grassland, CRP, and fallow. Can injure forage grasses. Do not use on leaching type soils.",
+   "productCellLines": [
+    "1 qt",
+    "Dicamba"
+   ],
+   "activeIngredientCellLines": [
+    "Dicamba (4)",
+    "1.0"
+   ],
+   "rowTopPt": 584.6,
+   "rowBottomPt": 606.7
+  },
+  {
+   "weedHeadingAsPrinted": "CANADA THISTLE",
+   "printedPage": 149,
+   "pdfPage": 151,
+   "rowIndexWithinWeed": 4,
+   "productCell": "1 to 3 qt of 3 lb ae/gal Glyphosate (see glyphosate table)",
+   "activeIngredientCell": "Glyphosate (9) 0.75 to 2.25 lb ae",
+   "comments": "Use in fallow and noncropland or as a spot treatment in cropland. Glyphosate products differ in concentration and adjuvant requirements. Refer to specific product labels for rate and adjuvant recommendations. Treated crop and nontarget plants will be injured or killed. Apply to Canada thistle that is growing actively and at or beyond the bud stage of growth or to actively growing rosettes in the fall. Wait at least 1 days after treatment before tilling treated areas.",
+   "productCellLines": [
+    "1 to 3 qt",
+    "of 3 lb ae/gal",
+    "Glyphosate",
+    "(see glyphosate table)"
+   ],
+   "activeIngredientCellLines": [
+    "Glyphosate (9)",
+    "0.75 to 2.25 lb ae"
+   ],
+   "rowTopPt": 617.9,
+   "rowBottomPt": 672.4,
+   "note": "Comments printed 'Wait at least 1 days' (kept verbatim)."
+  },
+  {
+   "weedHeadingAsPrinted": "CANADA THISTLE",
+   "printedPage": 149,
+   "pdfPage": 151,
+   "rowIndexWithinWeed": 5,
+   "productCell": "1.5 to 2.1 pt GrazonNext HL",
+   "activeIngredientCell": "Aminopyralid (4) + 2,4-D (4) 0.075 to 0.11 + 0.65 to 0.87",
+   "comments": "Use for broadcast or spot treatment in rangeland, pastures, and CRP. Apply when plants are actively growing.",
+   "productCellLines": [
+    "1.5 to 2.1 pt",
+    "GrazonNext HL"
+   ],
+   "activeIngredientCellLines": [
+    "Aminopyralid (4) +",
+    "2,4-D (4)",
+    "0.075 to 0.11 +",
+    "0.65 to 0.87"
+   ],
+   "rowTopPt": 683.7,
+   "rowBottomPt": 727.3,
+   "note": "Last row on printed p.149; CANADA THISTLE continues on p.150 under a repeated band heading. This row itself does not span the break."
+  },
+  {
+   "weedHeadingAsPrinted": "CANADA THISTLE",
+   "printedPage": 150,
+   "pdfPage": 152,
+   "rowIndexWithinWeed": 6,
+   "productCell": "5 to 7 fl oz Milestone",
+   "activeIngredientCell": "Aminopyralid (4) 0.078 to 0.109",
+   "comments": "Use for broadcast or spot treatment in rangeland, pastures, noncropland, or CRP. Apply in the fall to vegetative plants or in the spring to plants in the pre-bud growth stage.",
+   "productCellLines": [
+    "5 to 7 fl oz",
+    "Milestone"
+   ],
+   "activeIngredientCellLines": [
+    "Aminopyralid (4)",
+    "0.078 to 0.109"
+   ],
+   "rowTopPt": 122.0,
+   "rowBottomPt": 144.1
+  },
+  {
+   "weedHeadingAsPrinted": "CANADA THISTLE",
+   "printedPage": 150,
+   "pdfPage": 152,
+   "rowIndexWithinWeed": 7,
+   "productCell": "0.33 to 0.67 pt Stinger",
+   "activeIngredientCell": "Clopyralid (4) 0.13 to 0.25",
+   "comments": "Apply to Canada thistle in field corn after corn emergence through 24-inch corn and when thistles are at least 4 inches in diameter or height but before bud stage. Do not cultivate before or within 2 weeks after treatment. Apply over-the-top of the crop or with drop nozzles in 10 gal/a or more of spray. Can rotate to small grains anytime. Other crops may require a waiting period of 12 months or more. Do not apply aerially. Do not contaminate irrigation ditches or water used for irrigation or domestic purposes. Can be tank-mixed with 2,4-D. See label for uses in rangeland, CRP, and fallow.",
+   "productCellLines": [
+    "0.33 to 0.67 pt",
+    "Stinger"
+   ],
+   "activeIngredientCellLines": [
+    "Clopyralid (4)",
+    "0.13 to 0.25"
+   ],
+   "rowTopPt": 155.3,
+   "rowBottomPt": 231.4
+  },
+  {
+   "weedHeadingAsPrinted": "CANADA THISTLE",
+   "printedPage": 150,
+   "pdfPage": 152,
+   "rowIndexWithinWeed": 8,
+   "productCell": "1 to 2 pt Tordon 22K",
+   "activeIngredientCell": "Picloram (4) 0.25 to 0.5",
+   "comments": "A restricted-use pesticide. Use for spot treatment only in noncropland, CRP, range, and pastureland. Can injure forage grasses. Apply to actively growing Canada thistle in fall or in spring at early flower bud. Do not allow grazing for 2 weeks after treatment. Not recommended for coarsely textured soils. Picloram can remain in the soil for 1 or more years.",
+   "productCellLines": [
+    "1 to 2 pt",
+    "Tordon 22K"
+   ],
+   "activeIngredientCellLines": [
+    "Picloram (4)",
+    "0.25 to 0.5"
+   ],
+   "rowTopPt": 242.6,
+   "rowBottomPt": 286.3
+  },
+  {
+   "weedHeadingAsPrinted": "FIELD BINDWEED",
+   "printedPage": 150,
+   "pdfPage": 152,
+   "rowIndexWithinWeed": 1,
+   "productCell": "0.75 to 2 qt of 4 lb/gal 2,4-D amine or LVE",
+   "activeIngredientCell": "2,4-D (4) 0.75 to 2.0",
+   "comments": "Apply in spring when plant is in bud stage or in fall after 12 inches of new growth.",
+   "productCellLines": [
+    "0.75 to 2 qt",
+    "of 4 lb/gal",
+    "2,4-D amine or LVE"
+   ],
+   "activeIngredientCellLines": [
+    "2,4-D (4)",
+    "0.75 to 2.0"
+   ],
+   "rowTopPt": 320.1,
+   "rowBottomPt": 353.0
+  },
+  {
+   "weedHeadingAsPrinted": "FIELD BINDWEED",
+   "printedPage": 150,
+   "pdfPage": 152,
+   "rowIndexWithinWeed": 2,
+   "productCell": "1 qt Dicamba",
+   "activeIngredientCell": "Dicamba (4) 1.0",
+   "comments": "Apply as broadcast or spot treatment to actively growing plants after crop harvest and before killing frost. See label for cropping limitations.",
+   "productCellLines": [
+    "1 qt",
+    "Dicamba"
+   ],
+   "activeIngredientCellLines": [
+    "Dicamba (4)",
+    "1.0"
+   ],
+   "rowTopPt": 364.2,
+   "rowBottomPt": 386.3
+  },
+  {
+   "weedHeadingAsPrinted": "FIELD BINDWEED",
+   "printedPage": 150,
+   "pdfPage": 152,
+   "rowIndexWithinWeed": 3,
+   "productCell": "1 pt Dicamba + 1 qt of 4 lb/gal 2,4-D amine or LVE",
+   "activeIngredientCell": "Dicamba (4) + 2,4-D (4) 0.5 + 1.0",
+   "comments": "Apply to pasture, rangeland, cropland, and noncropland areas. Follow label directions and note cropping limitations.",
+   "productCellLines": [
+    "1 pt",
+    "Dicamba +",
+    "1 qt of 4 lb/gal",
+    "2,4-D amine or LVE"
+   ],
+   "activeIngredientCellLines": [
+    "Dicamba (4) +",
+    "2,4-D (4)",
+    "0.5 + 1.0"
+   ],
+   "rowTopPt": 397.6,
+   "rowBottomPt": 441.2
+  },
+  {
+   "weedHeadingAsPrinted": "FIELD BINDWEED",
+   "printedPage": 150,
+   "pdfPage": 152,
+   "rowIndexWithinWeed": 4,
+   "productCell": "1 to 2 pt Dicamba + 1 to 2 qt of 3 lb ae/gal Glyphosate",
+   "activeIngredientCell": "Dicamba (4) + Glyphosate (9) 0.5 to 1.0 + 0.75 to 1.5 lb ae",
+   "comments": "Glyphosate products differ in concentration and adjuvant requirements. Refer to specific product labels for rate and adjuvant recommendations. Apply when weed is growing actively, at or beyond full bloom, or between August and October at least 8 weeks after last tillage. Do not disturb treated areas for 7 days after application. Do not plant wheat for 45 days for each pint of Banvel or Clarity applied. For best results, use flat-fan nozzles.",
+   "productCellLines": [
+    "1 to 2 pt",
+    "Dicamba +",
+    "1 to 2 qt of 3 lb ae/gal",
+    "Glyphosate"
+   ],
+   "activeIngredientCellLines": [
+    "Dicamba (4) +",
+    "Glyphosate (9)",
+    "0.5 to 1.0 +",
+    "0.75 to 1.5 lb ae"
+   ],
+   "rowTopPt": 452.5,
+   "rowBottomPt": 506.9
+  },
+  {
+   "weedHeadingAsPrinted": "FIELD BINDWEED",
+   "printedPage": 150,
+   "pdfPage": 152,
+   "rowIndexWithinWeed": 5,
+   "productCell": "22 to 32 oz Facet L, 0.5 to 0.75 pt QuinStar 4L, or 0.34 to 1 lb QuinStar",
+   "activeIngredientCell": "Quinclorac (4) 0.25 to 0.38",
+   "comments": "Apply to actively growing bindweed with at least 4-inch vines in sorghum or in fallow before planting sorghum or wheat. Always apply with COC or methylated seed soil adjuvant. Include AMS at 17 lb/100 gal for best performance. Do not plant any crop other than wheat or sorghum within 10 months after application. Do not plant alfalfa for at least 24 months after application. Quinclorac is labeled for use in pasture, rangeland, Conservation Reserve Program land, and switchgrass establishment and maintenance.",
+   "productCellLines": [
+    "22 to 32 oz",
+    "Facet L,",
+    "0.5 to 0.75 pt",
+    "QuinStar 4L,",
+    "or 0.34 to 1 lb",
+    "QuinStar"
+   ],
+   "activeIngredientCellLines": [
+    "Quinclorac (4)",
+    "0.25 to 0.38"
+   ],
+   "rowTopPt": 518.2,
+   "rowBottomPt": 583.5
+  },
+  {
+   "weedHeadingAsPrinted": "FIELD BINDWEED",
+   "printedPage": 150,
+   "pdfPage": 152,
+   "rowIndexWithinWeed": 6,
+   "productCell": "1 gal of 3 lb ae/gal Glyphosate (see glyphosate table)",
+   "activeIngredientCell": "Glyphosate (9) 3 lb ae",
+   "comments": "Glyphosate products differ in concentration and adjuvant requirements. Refer to specific product labels for rate and adjuvant recommendations. Apply to actively growing bindweed from August to October on land not in crops. Can be applied as spot treatment in some crops.",
+   "productCellLines": [
+    "1 gal",
+    "of 3 lb ae/gal",
+    "Glyphosate",
+    "(see glyphosate table)"
+   ],
+   "activeIngredientCellLines": [
+    "Glyphosate (9)",
+    "3 lb ae"
+   ],
+   "rowTopPt": 594.7,
+   "rowBottomPt": 638.4
+  },
+  {
+   "weedHeadingAsPrinted": "FIELD BINDWEED",
+   "printedPage": 150,
+   "pdfPage": 152,
+   "rowIndexWithinWeed": 7,
+   "productCell": "32 oz Journey",
+   "activeIngredientCell": "Imazapic (2) + Glyphosate (9) 0.1875 + 0.375 lb ae",
+   "comments": "Apply with 2 pt/a MSO to actively growing runners on noncropland.",
+   "productCellLines": [
+    "32 oz",
+    "Journey"
+   ],
+   "activeIngredientCellLines": [
+    "Imazapic (2) +",
+    "Glyphosate (9)",
+    "0.1875 + 0.375 lb ae"
+   ],
+   "rowTopPt": 649.7,
+   "rowBottomPt": 682.5
+  },
+  {
+   "weedHeadingAsPrinted": "FIELD BINDWEED",
+   "printedPage": 150,
+   "pdfPage": 152,
+   "rowIndexWithinWeed": 8,
+   "productCell": "12 oz Plateau",
+   "activeIngredientCell": "Imazapic (2) 0.1875",
+   "comments": "Apply with an adjuvant (2 pt/a MSO or 0.25% NIS) to actively growing runners. For use on CRP, roadsides, and other noncropland sites.",
+   "productCellLines": [
+    "12 oz",
+    "Plateau"
+   ],
+   "activeIngredientCellLines": [
+    "Imazapic (2)",
+    "0.1875"
+   ],
+   "rowTopPt": 693.8,
+   "rowBottomPt": 715.9
+  },
+  {
+   "weedHeadingAsPrinted": "FIELD BINDWEED",
+   "printedPage": 151,
+   "pdfPage": 153,
+   "rowIndexWithinWeed": 9,
+   "productCell": "1 to 2 pt Tordon 22K + 1 qt 2,4-D",
+   "activeIngredientCell": "Picloram (4) + 2,4-D (4) 0.25 to 0.5 + 1.0",
+   "comments": "Tordon 22K is a restricted-use pesticide. Can be broadcast applied to grasslands and fallow cropland. Persistent in soils. See label precautions for aerial applications.",
+   "productCellLines": [
+    "1 to 2 pt",
+    "Tordon 22K +",
+    "1 qt",
+    "2,4-D"
+   ],
+   "activeIngredientCellLines": [
+    "Picloram (4) +",
+    "2,4-D (4)",
+    "0.25 to 0.5 + 1.0"
+   ],
+   "rowTopPt": 122.0,
+   "rowBottomPt": 165.6
+  },
+  {
+   "weedHeadingAsPrinted": "FIELD BINDWEED",
+   "printedPage": 151,
+   "pdfPage": 153,
+   "rowIndexWithinWeed": 10,
+   "productCell": "0.5 to 1 pt Tordon 22K + 0.5 to 2 qt of 4 lb/gal 2,4-D amine or LVE",
+   "activeIngredientCell": "Picloram (4) + 2,4-D (4) 0.13 to 0.25 + 0.5 to 2.0",
+   "comments": "Tordon 22K is a restricted-use pesticide. For reduction of field bindweed and for control of many annual weeds after wheat harvest and before planting winter wheat, barley, or oat. Apply after grain harvest and again about mid-May during fallow season. Do not treat with Tordon more than once in each calendar year. Avoid spray drift.",
+   "productCellLines": [
+    "0.5 to 1 pt",
+    "Tordon 22K +",
+    "0.5 to 2 qt of 4 lb/gal",
+    "2,4-D amine or LVE"
+   ],
+   "activeIngredientCellLines": [
+    "Picloram (4) +",
+    "2,4-D (4)",
+    "0.13 to 0.25 +",
+    "0.5 to 2.0"
+   ],
+   "rowTopPt": 176.9,
+   "rowBottomPt": 220.6
+  },
+  {
+   "weedHeadingAsPrinted": "JOHNSONGRASS",
+   "printedPage": 151,
+   "pdfPage": 153,
+   "rowIndexWithinWeed": 1,
+   "productCell": "1 to 3 qt of 3 lb ae/gal Glyphosate (see glyphosate table)",
+   "activeIngredientCell": "Glyphosate (9) 0.75 to 2.25 lb ae",
+   "comments": "Glyphosate products differ in concentration and adjuvant requirements. Refer to specific product labels for rate and adjuvant recommendations. For best results, apply to actively growing plants when most are at least 18 inches tall and at the boot to head stages of growth. Do not apply after the plants turn brown in the fall. Allow 7 or more days between application and tillage. Can be used as a spot treatment in some crops. Always follow label directions. For best results, use flat-fan nozzles and 3 to 10 gal/a spray.",
+   "productCellLines": [
+    "1 to 3 qt",
+    "of 3 lb ae/gal",
+    "Glyphosate",
+    "(see glyphosate table)"
+   ],
+   "activeIngredientCellLines": [
+    "Glyphosate (9)",
+    "0.75 to 2.25 lb ae"
+   ],
+   "rowTopPt": 254.4,
+   "rowBottomPt": 319.6
+  },
+  {
+   "weedHeadingAsPrinted": "JOHNSONGRASS",
+   "printedPage": 151,
+   "pdfPage": 153,
+   "rowIndexWithinWeed": 2,
+   "productCell": "24 to 32 oz Journey",
+   "activeIngredientCell": "Imazapic (2) + Glyphosate(9) 0.14 to 0.187 + 0.28 to 0.375 lb ae",
+   "comments": "Apply with 2 pt/a MSO on roadsides and other noncropland sites.",
+   "productCellLines": [
+    "24 to 32 oz",
+    "Journey"
+   ],
+   "activeIngredientCellLines": [
+    "Imazapic (2) +",
+    "Glyphosate(9)",
+    "0.14 to 0.187 +",
+    "0.28 to 0.375 lb ae"
+   ],
+   "rowTopPt": 330.9,
+   "rowBottomPt": 374.6,
+   "note": "Printed 'Glyphosate(9)' with no space before the parenthesis."
+  },
+  {
+   "weedHeadingAsPrinted": "JOHNSONGRASS",
+   "printedPage": 151,
+   "pdfPage": 153,
+   "rowIndexWithinWeed": 3,
+   "productCell": "6 oz Oust XP",
+   "activeIngredientCell": "Sulfometuron (2) 0.28",
+   "comments": "Do not apply to cropland. Apply preemergence or early postemergence to boot stage. To reduce drift, apply at low pressures with coarse-spray nozzles.",
+   "productCellLines": [
+    "6 oz",
+    "Oust XP"
+   ],
+   "activeIngredientCellLines": [
+    "Sulfometuron (2)",
+    "0.28"
+   ],
+   "rowTopPt": 385.8,
+   "rowBottomPt": 407.9
+  },
+  {
+   "weedHeadingAsPrinted": "JOHNSONGRASS",
+   "printedPage": 151,
+   "pdfPage": 153,
+   "rowIndexWithinWeed": 4,
+   "productCell": "0.75 to 2 oz Outrider",
+   "activeIngredientCell": "Sulfosulfuron (2) 0.035 to 0.094",
+   "comments": "For control in select pasture grasses, rangeland, and noncropland areas. For best results, apply to actively growing plants at least 18 to 24 inches tall up to the head stage of growth. Add 0.25% NIS. See label for specific rates, further directions, and precautions.",
+   "productCellLines": [
+    "0.75 to 2 oz",
+    "Outrider"
+   ],
+   "activeIngredientCellLines": [
+    "Sulfosulfuron (2)",
+    "0.035 to 0.094"
+   ],
+   "rowTopPt": 419.2,
+   "rowBottomPt": 452.0
+  },
+  {
+   "weedHeadingAsPrinted": "JOHNSONGRASS",
+   "printedPage": 151,
+   "pdfPage": 153,
+   "rowIndexWithinWeed": 5,
+   "productCell": "1 oz Pastora",
+   "activeIngredientCell": "Nicosulfuron (2) + Metsulfuron (2)",
+   "comments": "Controls seedlings or plants up to 18 inches tall in established bermudagrass pastures or hay meadows. Applications of Pastora may result in temporary yellowing and/or stunting of bermudagrass. Grass response is minimized by treating when bermudagrass has less than 2 inches of new growth during initial green-up or by treating within 7 days after cutting for hay.",
+   "productCellLines": [
+    "1 oz",
+    "Pastora"
+   ],
+   "activeIngredientCellLines": [
+    "Nicosulfuron (2) +",
+    "Metsulfuron (2)"
+   ],
+   "rowTopPt": 463.3,
+   "rowBottomPt": 506.9,
+   "note": "Active-ingredient cell has no rate lines (names only)."
+  },
+  {
+   "weedHeadingAsPrinted": "JOHNSONGRASS",
+   "printedPage": 151,
+   "pdfPage": 153,
+   "rowIndexWithinWeed": 6,
+   "productCell": "8 to 12 oz Plateau",
+   "activeIngredientCell": "Imazapic (2) 0.125 to 0.1875",
+   "comments": "Apply with an adjuvant (2 pt/a MSO or 0.25% NIS). For use on CRP, roadsides, and other noncropland sites.",
+   "productCellLines": [
+    "8 to 12 oz",
+    "Plateau"
+   ],
+   "activeIngredientCellLines": [
+    "Imazapic (2)",
+    "0.125 to 0.1875"
+   ],
+   "rowTopPt": 518.2,
+   "rowBottomPt": 540.3
+  },
+  {
+   "weedHeadingAsPrinted": "JOHNSONGRASS",
+   "printedPage": 151,
+   "pdfPage": 153,
+   "rowIndexWithinWeed": 7,
+   "productCell": "7.5 to 10 gal Pramitol 25E",
+   "activeIngredientCell": "Prometon (5) 15.0 to 20.0",
+   "comments": "For use on industrial sites and noncrop areas. Apply before or up to 3 months after weeds emerge.",
+   "productCellLines": [
+    "7.5 to 10 gal",
+    "Pramitol 25E"
+   ],
+   "activeIngredientCellLines": [
+    "Prometon (5)",
+    "15.0 to 20.0"
+   ],
+   "rowTopPt": 551.5,
+   "rowBottomPt": 573.6
+  },
+  {
+   "weedHeadingAsPrinted": "JOHNSONGRASS",
+   "printedPage": 151,
+   "pdfPage": 153,
+   "rowIndexWithinWeed": 8,
+   "productCell": "1.25 to 1.6 oz Purestand Max",
+   "activeIngredientCell": "Sulfosulfuron (2) + Metsulfuron (2) 0.047 to 0.06 + 0.012 to 0.015",
+   "comments": "For use in bermudagrass pasture, CRP, and rangeland. For best control of johnsongrass, apply when plants are 18 to 24 inches tall up to head stage. Include a NIS at 0.25% v/v.",
+   "productCellLines": [
+    "1.25 to 1.6 oz",
+    "Purestand Max"
+   ],
+   "activeIngredientCellLines": [
+    "Sulfosulfuron (2) +",
+    "Metsulfuron (2)",
+    "0.047 to 0.06 +",
+    "0.012 to 0.015"
+   ],
+   "rowTopPt": 584.9,
+   "rowBottomPt": 628.5
+  },
+  {
+   "weedHeadingAsPrinted": "JOHNSONGRASS",
+   "printedPage": 151,
+   "pdfPage": 153,
+   "rowIndexWithinWeed": 9,
+   "productCell": "Treflan, Fusilade, Accent, Beacon, and Assure II or Quiz",
+   "activeIngredientCell": "Trifluralin (3), Fluazifop-P (1), Nicosulfuron (2), Primisulfuron (2), and Quizalofop (1)",
+   "comments": "Refer to corn and soybean sections for general recommendations.",
+   "productCellLines": [
+    "Treflan, Fusilade,",
+    "Accent, Beacon, and",
+    "Assure II or Quiz"
+   ],
+   "activeIngredientCellLines": [
+    "Trifluralin (3),",
+    "Fluazifop-P (1),",
+    "Nicosulfuron (2),",
+    "Primisulfuron (2),",
+    "and Quizalofop (1)"
+   ],
+   "rowTopPt": 639.7,
+   "rowBottomPt": 694.3,
+   "note": "Product cell has no rate; names only. Active-ingredient cell has no rate lines."
+  },
+  {
+   "weedHeadingAsPrinted": "MUSK THISTLE",
+   "printedPage": 152,
+   "pdfPage": 154,
+   "rowIndexWithinWeed": 1,
+   "productCell": "1.5 to 2 qt of 4 lb/gal 2,4-D amine, LVE, or mixed formulations",
+   "activeIngredientCell": "2,4-D amine (4) 1.5 to 2.0",
+   "comments": "Apply during rosette stage of growth. In spring, apply 2,4-D at 1.5 lb ae/a. For best control in fall, apply 2,4-D LVE at 2 lb/a. 2,4-D amine can be applied in fall, if soil moisture is favorable and air temperature exceeds 50°F.",
+   "productCellLines": [
+    "1.5 to 2 qt",
+    "of 4 lb/gal",
+    "2,4-D amine, LVE,",
+    "or mixed formulations"
+   ],
+   "activeIngredientCellLines": [
+    "2,4-D amine (4)",
+    "1.5 to 2.0"
+   ],
+   "rowTopPt": 122.0,
+   "rowBottomPt": 165.7
+  },
+  {
+   "weedHeadingAsPrinted": "MUSK THISTLE",
+   "printedPage": 152,
+   "pdfPage": 154,
+   "rowIndexWithinWeed": 2,
+   "productCell": "1 to 2.5 oz Chaparral",
+   "activeIngredientCell": "Aminopyralid (4) + Metsulfuron (2) 0.034 to 0.084 + 0.005 to 0.013",
+   "comments": "Use for broadcast or spot treatment in rangeland, pastures, and CRP. Treat plants in the spring or fall. See label for recommendations for bolted to early bloom stage plants.",
+   "productCellLines": [
+    "1 to 2.5 oz",
+    "Chaparral"
+   ],
+   "activeIngredientCellLines": [
+    "Aminopyralid (4) +",
+    "Metsulfuron (2)",
+    "0.034 to 0.084 +",
+    "0.005 to 0.013"
+   ],
+   "rowTopPt": 176.9,
+   "rowBottomPt": 220.6
+  },
+  {
+   "weedHeadingAsPrinted": "MUSK THISTLE",
+   "printedPage": 152,
+   "pdfPage": 154,
+   "rowIndexWithinWeed": 3,
+   "productCell": "0.25 to 0.5 oz Cimarron Plus",
+   "activeIngredientCell": "Metsulfuron (2) + Chlorsulfuron (2) 0.008 to 0.015 + 0.0023 to 0.0045",
+   "comments": "Apply in spring or early summer before flowering or to rosettes in the fall. Apply before the ground freezes.",
+   "productCellLines": [
+    "0.25 to 0.5 oz",
+    "Cimarron Plus"
+   ],
+   "activeIngredientCellLines": [
+    "Metsulfuron (2) +",
+    "Chlorsulfuron (2)",
+    "0.008 to 0.015 +",
+    "0.0023 to 0.0045"
+   ],
+   "rowTopPt": 231.8,
+   "rowBottomPt": 275.5
+  },
+  {
+   "weedHeadingAsPrinted": "MUSK THISTLE",
+   "printedPage": 152,
+   "pdfPage": 154,
+   "rowIndexWithinWeed": 4,
+   "productCell": "2 to 4 pt Curtail",
+   "activeIngredientCell": "Clopyralid (4)/ 2,4-D (4) 0.095 to 0.19 + 0.5 to 1.0",
+   "comments": "For use on rangeland, permanent grass pasture, CRP, and noncropland. Apply to actively growing rosettes in the spring or fall or to bolted thistles up to the bud stage.",
+   "productCellLines": [
+    "2 to 4 pt",
+    "Curtail"
+   ],
+   "activeIngredientCellLines": [
+    "Clopyralid (4)/",
+    "2,4-D (4)",
+    "0.095 to 0.19 +",
+    "0.5 to 1.0"
+   ],
+   "rowTopPt": 286.8,
+   "rowBottomPt": 330.4,
+   "note": "Printed with '/' ('Clopyralid (4)/') here, whereas the Canada thistle Curtail row uses '+'."
+  },
+  {
+   "weedHeadingAsPrinted": "MUSK THISTLE",
+   "printedPage": 152,
+   "pdfPage": 154,
+   "rowIndexWithinWeed": 5,
+   "productCell": "0.67 pt Dicamba",
+   "activeIngredientCell": "Dicamba (4) 0.33",
+   "comments": "Apply in spring during rosette stage of growth. Can be applied for control in fall if soil moisture is favorable and air temperature exceeds 50°F.",
+   "productCellLines": [
+    "0.67 pt",
+    "Dicamba"
+   ],
+   "activeIngredientCellLines": [
+    "Dicamba (4)",
+    "0.33"
+   ],
+   "rowTopPt": 341.7,
+   "rowBottomPt": 363.8
+  },
+  {
+   "weedHeadingAsPrinted": "MUSK THISTLE",
+   "printedPage": 152,
+   "pdfPage": 154,
+   "rowIndexWithinWeed": 6,
+   "productCell": "0.5 pt Dicamba + 0.75 qt 2,4-D amine or LVE",
+   "activeIngredientCell": "Dicamba (4) + 2,4-D (4) 0.25 + 0.75",
+   "comments": "Apply in spring during rosette stage of growth. Can be applied for control in fall if soil moisture is favorable and air temperature exceeds 50°F.",
+   "productCellLines": [
+    "0.5 pt",
+    "Dicamba +",
+    "0.75 qt",
+    "2,4-D amine or LVE"
+   ],
+   "activeIngredientCellLines": [
+    "Dicamba (4) +",
+    "2,4-D (4)",
+    "0.25 + 0.75"
+   ],
+   "rowTopPt": 375.0,
+   "rowBottomPt": 418.7
+  },
+  {
+   "weedHeadingAsPrinted": "MUSK THISTLE",
+   "printedPage": 152,
+   "pdfPage": 154,
+   "rowIndexWithinWeed": 7,
+   "productCell": "0.25 to 0.50 oz Escort XP or Metsulfuron",
+   "activeIngredientCell": "Metsulfuron (2) 0.009 to 0.019",
+   "comments": "Apply in the spring or fall to rosettes. Add 0.5 lb 2,4-D to enhance activity up to flowering. Note: Do not apply if drought conditions exist at intended time of application.",
+   "productCellLines": [
+    "0.25 to 0.50 oz",
+    "Escort XP",
+    "or Metsulfuron"
+   ],
+   "activeIngredientCellLines": [
+    "Metsulfuron (2)",
+    "0.009 to 0.019"
+   ],
+   "rowTopPt": 430.0,
+   "rowBottomPt": 462.8
+  },
+  {
+   "weedHeadingAsPrinted": "MUSK THISTLE",
+   "printedPage": 152,
+   "pdfPage": 154,
+   "rowIndexWithinWeed": 8,
+   "productCell": "1.2 to 1.5 pt GrazonNext HL",
+   "activeIngredientCell": "Aminopyralid (4) + 2,4-D (4) 0.064 to 0.08 + 0.5 to 0.62",
+   "comments": "Use for broadcast or spot treatment in rangeland, pastures, and CRP. Treat plants in the spring during rosette through bolting stage of development or in the fall.",
+   "productCellLines": [
+    "1.2 to 1.5 pt",
+    "GrazonNext HL"
+   ],
+   "activeIngredientCellLines": [
+    "Aminopyralid (4) +",
+    "2,4-D (4)",
+    "0.064 to 0.08 +",
+    "0.5 to 0.62"
+   ],
+   "rowTopPt": 474.1,
+   "rowBottomPt": 517.7
+  },
+  {
+   "weedHeadingAsPrinted": "MUSK THISTLE",
+   "printedPage": 152,
+   "pdfPage": 154,
+   "rowIndexWithinWeed": 9,
+   "productCell": "3 to 5 fl oz Milestone",
+   "activeIngredientCell": "Aminopyralid (4) 0.047 to 0.078",
+   "comments": "Use for broadcast or spot treatment in rangeland, pastures, noncropland, or CRP. Treat plants in the spring during rosette through bolting stages of development or in the fall.",
+   "productCellLines": [
+    "3 to 5 fl oz",
+    "Milestone"
+   ],
+   "activeIngredientCellLines": [
+    "Aminopyralid (4)",
+    "0.047 to 0.078"
+   ],
+   "rowTopPt": 529.0,
+   "rowBottomPt": 551.1
+  },
+  {
+   "weedHeadingAsPrinted": "MUSK THISTLE",
+   "printedPage": 152,
+   "pdfPage": 154,
+   "rowIndexWithinWeed": 10,
+   "productCell": "4 oz Overdrive",
+   "activeIngredientCell": "Diflufenzopyr (19)/ Dicamba (4) 0.05 + 0.125",
+   "comments": "For use on noncropland, pasture, hay, and rangeland. Apply in the spring to actively growing rosettes or bolted thistles up to the bud stage. Add NIS or MSO.",
+   "productCellLines": [
+    "4 oz",
+    "Overdrive"
+   ],
+   "activeIngredientCellLines": [
+    "Diflufenzopyr (19)/",
+    "Dicamba (4)",
+    "0.05 + 0.125"
+   ],
+   "rowTopPt": 562.3,
+   "rowBottomPt": 595.2
+  },
+  {
+   "weedHeadingAsPrinted": "MUSK THISTLE",
+   "printedPage": 152,
+   "pdfPage": 154,
+   "rowIndexWithinWeed": 11,
+   "productCell": "4 oz Rave",
+   "activeIngredientCell": "Triasulfuron (2)/ Dicamba (4) 0.022 + 0.138",
+   "comments": "Apply in spring to rosette stage or up to 5-inch tall bolted thistles. Add 0.5 lb 2,4-D (1 pt of 4 lb/gal) for enhanced control.",
+   "productCellLines": [
+    "4 oz",
+    "Rave"
+   ],
+   "activeIngredientCellLines": [
+    "Triasulfuron (2)/",
+    "Dicamba (4)",
+    "0.022 + 0.138"
+   ],
+   "rowTopPt": 606.5,
+   "rowBottomPt": 639.3,
+   "note": "In the text extraction this row's comment lines sit on slightly different baselines from columns 1-2 (the -layout text inserts blank lines between the row's lines); rendered page shows an ordinary 3-line row."
+  },
+  {
+   "weedHeadingAsPrinted": "MUSK THISTLE",
+   "printedPage": 152,
+   "pdfPage": 154,
+   "rowIndexWithinWeed": 12,
+   "productCell": "0.5 to 1 oz Telar XP",
+   "activeIngredientCell": "Chlorsulfuron (2) 0.023 to 0.047",
+   "comments": "For use on rangeland, permanent grass pasture, CRP, and noncropland. Apply in spring from rosette to pre-bloom stages of growth. Do not allow spray drift to contact nearby crops or other nontarget plants; injury can occur.",
+   "productCellLines": [
+    "0.5 to 1 oz",
+    "Telar XP"
+   ],
+   "activeIngredientCellLines": [
+    "Chlorsulfuron (2)",
+    "0.023 to 0.047"
+   ],
+   "rowTopPt": 650.6,
+   "rowBottomPt": 683.5
+  },
+  {
+   "weedHeadingAsPrinted": "MUSK THISTLE",
+   "printedPage": 153,
+   "pdfPage": 155,
+   "rowIndexWithinWeed": 13,
+   "productCell": "0.5 pt Tordon 22K + 1 qt of 4 lb/gal 2,4-D amine, LVE, or mixed formulations",
+   "activeIngredientCell": "Picloram (4) + 2,4-D (4) 0.13 + 1.0",
+   "comments": "Tordon 22K is a restricted-use pesticide. Apply from rosette up to flowering stage in spring after soil thawing.",
+   "productCellLines": [
+    "0.5 pt",
+    "Tordon 22K +",
+    "1 qt of 4 lb/gal",
+    "2,4-D amine, LVE,",
+    "or mixed formulations"
+   ],
+   "activeIngredientCellLines": [
+    "Picloram (4) +",
+    "2,4-D (4)",
+    "0.13 + 1.0"
+   ],
+   "rowTopPt": 122.0,
+   "rowBottomPt": 176.5
+  },
+  {
+   "weedHeadingAsPrinted": "MUSK THISTLE",
+   "printedPage": 153,
+   "pdfPage": 155,
+   "rowIndexWithinWeed": 14,
+   "productCell": "0.5 pt Tordon 22K",
+   "activeIngredientCell": "Picloram (4) 0.13",
+   "comments": "A restricted-use pesticide. Apply during rosette stage in the fall, before soil freezes.",
+   "productCellLines": [
+    "0.5 pt",
+    "Tordon 22K"
+   ],
+   "activeIngredientCellLines": [
+    "Picloram (4)",
+    "0.13"
+   ],
+   "rowTopPt": 187.7,
+   "rowBottomPt": 209.8
+  },
+  {
+   "weedHeadingAsPrinted": "SERICEA LESPEDEZA",
+   "printedPage": 153,
+   "pdfPage": 155,
+   "rowIndexWithinWeed": 1,
+   "productCell": "2.5 to 3 oz Chaparral",
+   "activeIngredientCell": "Aminopyralid (4) + Metsulfuron (2) 0.084 to 0.1 + 0.013 to 0.0156",
+   "comments": "Apply beginning at flower bud initiation through the full bloom stage of growth. Chaparral may suppress smooth brome, especially during environmental stress. Tall fescue may be stunted.",
+   "productCellLines": [
+    "2.5 to 3 oz",
+    "Chaparral"
+   ],
+   "activeIngredientCellLines": [
+    "Aminopyralid (4) +",
+    "Metsulfuron (2)",
+    "0.084 to 0.1 +",
+    "0.013 to 0.0156"
+   ],
+   "rowTopPt": 243.6,
+   "rowBottomPt": 287.2
+  },
+  {
+   "weedHeadingAsPrinted": "SERICEA LESPEDEZA",
+   "printedPage": 153,
+   "pdfPage": 155,
+   "rowIndexWithinWeed": 2,
+   "productCell": "0.625 oz Cimarron Plus",
+   "activeIngredientCell": "Metsulfuron (2) + Chlorsulfuron (2) 0.0188 + 0.006",
+   "comments": "Apply at 0.625 oz/a beginning at flower bud initiation through the full-bloom stage.",
+   "productCellLines": [
+    "0.625 oz",
+    "Cimarron Plus"
+   ],
+   "activeIngredientCellLines": [
+    "Metsulfuron (2) +",
+    "Chlorsulfuron (2)",
+    "0.0188 + 0.006"
+   ],
+   "rowTopPt": 298.5,
+   "rowBottomPt": 331.4
+  },
+  {
+   "weedHeadingAsPrinted": "SERICEA LESPEDEZA",
+   "printedPage": 153,
+   "pdfPage": 155,
+   "rowIndexWithinWeed": 3,
+   "productCell": "1 to 2 pt Garlon 4 Ultra",
+   "activeIngredientCell": "Triclopyr (4) 0.5 to 1.0",
+   "comments": "Do not apply to cropland, including rangeland and pasture. Apply when plants are actively growing. Use a minimum of 20 gal/a spray for ground application.",
+   "productCellLines": [
+    "1 to 2 pt",
+    "Garlon 4 Ultra"
+   ],
+   "activeIngredientCellLines": [
+    "Triclopyr (4)",
+    "0.5 to 1.0"
+   ],
+   "rowTopPt": 342.6,
+   "rowBottomPt": 364.7
+  },
+  {
+   "weedHeadingAsPrinted": "SERICEA LESPEDEZA",
+   "printedPage": 153,
+   "pdfPage": 155,
+   "rowIndexWithinWeed": 4,
+   "productCell": "0.4 to 0.5 oz Metsulfuron or 0.5 to 1 oz Escort XP",
+   "activeIngredientCell": "Metsulfuron (2) 0.015 to 0.0375",
+   "comments": "Apply after bud/bloom stage until first frost. For aerial application, use 3 to 5 gal/a spray, flat-fan nozzles, and NIS. See label for additional instructions and precautions. Note: Do not apply if drought conditions exist at intended time of application.",
+   "productCellLines": [
+    "0.4 to 0.5 oz",
+    "Metsulfuron",
+    "or 0.5 to 1 oz",
+    "Escort XP"
+   ],
+   "activeIngredientCellLines": [
+    "Metsulfuron (2)",
+    "0.015 to 0.0375"
+   ],
+   "rowTopPt": 376.0,
+   "rowBottomPt": 419.5,
+   "note": "Product cell is 4 lines: '0.4 to 0.5 oz' / 'Metsulfuron' (bold) / 'or 0.5 to 1 oz' / 'Escort XP' (bold)."
+  },
+  {
+   "weedHeadingAsPrinted": "SERICEA LESPEDEZA",
+   "printedPage": 153,
+   "pdfPage": 155,
+   "rowIndexWithinWeed": 5,
+   "productCell": "0.75 to 1.5 pt PastureGard HL",
+   "activeIngredientCell": "Triclopyr (4) + Fluroxypyr (4) 0.28 to 0.56 + 0.094 to 0.19",
+   "comments": "Apply when plants are 12 to 15 inches tall in the late spring to early summer before bloom. Use higher rate for dense stands or later stages of growth.",
+   "productCellLines": [
+    "0.75 to 1.5 pt",
+    "PastureGard HL"
+   ],
+   "activeIngredientCellLines": [
+    "Triclopyr (4) +",
+    "Fluroxypyr (4)",
+    "0.28 to 0.56 +",
+    "0.094 to 0.19"
+   ],
+   "rowTopPt": 430.9,
+   "rowBottomPt": 474.5
+  },
+  {
+   "weedHeadingAsPrinted": "SERICEA LESPEDEZA",
+   "printedPage": 153,
+   "pdfPage": 155,
+   "rowIndexWithinWeed": 6,
+   "productCell": "1 to 2 pt Remedy Ultra or 1.4 to 2.8 pt Trycera",
+   "activeIngredientCell": "Triclopyr (4) 0.5 to 1.0",
+   "comments": "Apply when plants are growing actively in the vegetative stage ( June) or in flower (late July to September). Use a minimum of 20 gal/a spray for ground application. For aerial application, use 3 to 5 gal/a spray.",
+   "productCellLines": [
+    "1 to 2 pt",
+    "Remedy Ultra",
+    "or 1.4 to 2.8 pt",
+    "Trycera"
+   ],
+   "activeIngredientCellLines": [
+    "Triclopyr (4)",
+    "0.5 to 1.0"
+   ],
+   "rowTopPt": 485.8,
+   "rowBottomPt": 529.4,
+   "note": "Printed '( June)' - visible gap after the opening parenthesis on the rendered page; text layer has a space there. Kept as in the text layer."
+  },
+  {
+   "weedHeadingAsPrinted": "SERICEA LESPEDEZA",
+   "printedPage": 153,
+   "pdfPage": 155,
+   "rowIndexWithinWeed": 7,
+   "productCell": "2 pt Surmount",
+   "activeIngredientCell": "Picloram (4) + Fluroxypyr (4) 0.3 + 0.24",
+   "comments": "A restricted-use pesticide. Apply when plants are 12 to 15 inches tall in the late spring to early summer before bloom.",
+   "productCellLines": [
+    "2 pt",
+    "Surmount"
+   ],
+   "activeIngredientCellLines": [
+    "Picloram (4) +",
+    "Fluroxypyr (4)",
+    "0.3 + 0.24"
+   ],
+   "rowTopPt": 540.7,
+   "rowBottomPt": 573.6
+  }
+ ]
+}

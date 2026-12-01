@@ -1,0 +1,14 @@
+{
+  "_comment": "Spellings that mean the same active ingredient. Left side: a name as printed in a source document (any case). Right side: the key used to recognise that active ingredient across documents, for rotation and for joining K-State timing rows to KDA herbicide rows. Printed names in weeds.json are never changed by this file. The mode-of-action group always comes from the document, never from this file.",
+  "aliases": {
+    "2,4-D LV Ester": "2,4-d",
+    "2,4-D LVE": "2,4-d",
+    "2,4-D amine": "2,4-d",
+    "metsulfuron methyl": "metsulfuron",
+    "metsulfuron-methyl": "metsulfuron",
+    "fluazifop-p-butyl": "fluazifop-p",
+    "quizalofop-p": "quizalofop",
+    "fenoxaprop-ethyl": "fenoxaprop",
+    "florpyrauxifen-benzyl": "florpyrauxifen"
+  }
+}

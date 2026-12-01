@@ -1,0 +1,63 @@
+{
+  // Hand-written notes about oddities in the KDA documents. The importer attaches each note to
+  // the weed from that file and never changes the text. "quote" must appear in the document
+  // exactly; the importer warns if it does not (for example after KDA issues a corrected file).
+  //
+  // The two wrong-weed sentences (musk thistle in the bull thistle file, bur ragweed in the
+  // Caucasian bluestem file) are found by the importer itself and need no entry here.
+  "notes": [
+    {
+      "file": "burragweedcontrolprogram.pdf",
+      "quote": "Ambrosia grayii",
+      "note": "The species name is printed \"grayii\" with a double i. ITIS and USDA PLANTS spell it Ambrosia grayi. Kept as printed."
+    },
+    {
+      "file": "burragweedcontrolprogram.pdf",
+      "quote": "toward the base of the stem), broadly ovate",
+      "note": "The Description has a closing parenthesis with no opening one. This is how the document prints it."
+    },
+    {
+      "file": "Bull Thistle Cirsium vulgare.pdf",
+      "quote": "Cirsium vulgare Zouhar, Kris.",
+      "note": "The text printed after the species name, \"Zouhar, Kris.\", reads like the author of a literature reference rather than a botanical authority (ITIS gives Cirsium vulgare (Savi) Ten.). Kept as printed."
+    },
+    {
+      "file": "leafyspurgecontrolprogram.pdf",
+      "quote": "Euphorbia virgata Waldst. & Kit.",
+      "note": "The document names leafy spurge Euphorbia virgata Waldst. & Kit. USDA PLANTS lists leafy spurge as Euphorbia esula L. Kept as printed; both names are matched during identification."
+    },
+    {
+      "file": "leafyspurgecontrolprogram.pdf",
+      "quote": "Flowering May -September and; fruiting June-October.",
+      "note": "The flowering sentence and the double period after \"entire\" are printed this way in the document; they are not import errors."
+    },
+    {
+      "file": "kudzucontrolprogram.pdf",
+      "quote": "Sanjapp & Predeep",
+      "note": "The authority is printed \"ex Sanjapp & Predeep\"; ITIS and USDA PLANTS give \"ex Sanjappa & Predeep\". Kept as printed."
+    },
+    {
+      "file": "johnsongrasscontrolprogram.pdf",
+      "note": "The herbicide table prints primisulfuron with mode-of-action group 1, while every other sulfonylurea in the same table is printed as group 2. Kept as printed; confirm with KDA or the product label before relying on it for rotation."
+    },
+    {
+      "file": "johnsongrasscontrolprogram.pdf",
+      "quote": "about 2 mm long, .",
+      "note": "The stray \", .\" in the Description is printed this way in the document."
+    },
+    {
+      "file": "muskthistlecontrolprogram.pdf",
+      "note": "This 2020 document prints K.A.R. 4-8-27 with no subsection letter. The 2025 documents use K.A.R. 4-8-27(d) through (p) for other weeds. The citation is stored as printed and may have been superseded."
+    },
+    {
+      "file": "Diffuse Knapweed Control Methods.pdf",
+      "quote": "only the flower needs to be destroyed for control",
+      "note": "The Control Practices section says both that the roots and the flowers must be destroyed and that only the flower needs to be destroyed. Both statements are in the document; ask the county weed director which applies."
+    },
+    {
+      "file": "Spotted Knapweed Control Methods.pdf",
+      "quote": "only the flower needs to be destroyed for control",
+      "note": "The Control Practices section says both that the roots and the flowers must be destroyed and that only the flower needs to be destroyed. Both statements are in the document; ask the county weed director which applies."
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+<ContentPage
+    x:Class="KansasWeedId.App.Views.IdentifyPage"
+    xmlns:vm="clr-namespace:KansasWeedId.App.ViewModels"
+    xmlns:profiles="clr-namespace:KansasWeedId.Core.Profiles;assembly=KansasWeedId.Core"
+    x:DataType="vm:IdentifyViewModel"
+    Title="Identify by photo">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16,12" Spacing="12" MaximumWidthRequest="760" HorizontalOptions="Start">
+
+            <Label Text="{Binding PhotoHint}" />
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Button Grid.Column="0" Text="Take a photo" Command="{Binding TakePhotoCommand}" IsEnabled="{Binding CanAddPhoto}" LineBreakMode="WordWrap" />
+                <Button Grid.Column="1" Text="Choose photos" Command="{Binding ChoosePhotosCommand}" IsEnabled="{Binding CanAddPhoto}" Style="{StaticResource OutlineButton}" LineBreakMode="WordWrap" />
+            </Grid>
+
+            <!-- The photos chosen so far, each with what it shows -->
+            <VerticalStackLayout Spacing="8" IsVisible="{Binding HasPhotos}" BindableLayout.ItemsSource="{Binding Photos}">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="vm:PhotoItem">
+                        <Border Style="{StaticResource Card}">
+                            <Grid ColumnDefinitions="96,*" ColumnSpacing="12">
+                                <Image Grid.Column="0" Source="{Binding Path}" Aspect="AspectFill" HeightRequest="96" WidthRequest="96"
+                                       SemanticProperties.Description="Photo of the plant" />
+                                <VerticalStackLayout Grid.Column="1" Spacing="4">
+                                    <Label Text="This photo shows" FontFamily="OpenSansSemibold" />
+                                    <Picker ItemsSource="{Binding Source={RelativeSource AncestorType={x:Type vm:IdentifyViewModel}}, Path=Organs}"
+                                            SelectedItem="{Binding Organ}" SemanticProperties.Description="What this photo shows" />
+                                    <Button Text="Remove" Style="{StaticResource OutlineButton}" HorizontalOptions="Start"
+                                            IsEnabled="{Binding Source={RelativeSource AncestorType={x:Type vm:IdentifyViewModel}}, Path=NotBusy}"
+                                            Command="{Binding Source={RelativeSource AncestorType={x:Type vm:IdentifyViewModel}}, Path=RemovePhotoCommand}" CommandParameter="{Binding .}" />
+                                </VerticalStackLayout>
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </VerticalStackLayout>
+
+            <Button Text="Identify" Command="{Binding IdentifyCommand}" IsEnabled="{Binding CanIdentify}" IsVisible="{Binding HasPhotos}" />
+            <ActivityIndicator IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}" HorizontalOptions="Start" />
+            <Label Text="{Binding Message}" IsVisible="{Binding Message, Converter={StaticResource HasText}}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+
+            <!-- Photos taken with no signal -->
+            <Border Style="{StaticResource Card}" IsVisible="{Binding HasWaiting}">
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="{Binding WaitingText}" FontFamily="OpenSansSemibold" />
+                    <Button Text="Send waiting photos" Command="{Binding SendWaitingCommand}" IsEnabled="{Binding NotBusy}" HorizontalOptions="Start" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Button Text="No signal or a poor photo? Identify by description" Command="{Binding OpenKeyCommand}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" LineBreakMode="WordWrap" />
+
+            <!-- Result -->
+            <VerticalStackLayout Spacing="12" IsVisible="{Binding HasResult}">
+
+                <Border Style="{StaticResource LabelNotice}" IsVisible="{Binding IsRegulated}">
+                    <Label Text="{Binding Headline}" Style="{StaticResource LabelNoticeText}" FontSize="20" SemanticProperties.HeadingLevel="Level1" />
+                </Border>
+                <Border Style="{StaticResource Callout}" IsVisible="{Binding IsPossible}">
+                    <Label Text="{Binding Headline}" FontFamily="OpenSansSemibold" FontSize="20" SemanticProperties.HeadingLevel="Level1" />
+                </Border>
+                <Border Style="{StaticResource Card}" IsVisible="{Binding IsNotListed}">
+                    <Label Text="{Binding Headline}" FontFamily="OpenSansSemibold" FontSize="20" SemanticProperties.HeadingLevel="Level1" />
+                </Border>
+
+                <Label Text="{Binding Explanation}" Style="{StaticResource DocumentText}" />
+                <Label Text="{Binding Caution}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+
+                <!-- Similar-named weeds on the list: shown straight after the caution -->
+                <Border Style="{StaticResource Callout}" IsVisible="{Binding LookAlikeWarning, Converter={StaticResource HasText}}">
+                    <Label Text="{Binding LookAlikeWarning}" LineBreakMode="WordWrap" />
+                </Border>
+
+                <!-- The photo, with the document's description next to it, to confirm the match by eye -->
+                <Image Source="{Binding LeadPhoto}" Aspect="AspectFit" HeightRequest="240" HorizontalOptions="Start"
+                       IsVisible="{Binding LeadPhoto, Converter={StaticResource HasText}}" SemanticProperties.Description="Your photo of the plant" />
+
+                <VerticalStackLayout Spacing="8" IsVisible="{Binding HasDescription}">
+                    <Label Text="{Binding DescriptionHeading}" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                    <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Description}">
+                        <BindableLayout.ItemTemplate>
+                            <DataTemplate x:DataType="profiles:DocParagraph">
+                                <Label Text="{Binding Text}" Style="{StaticResource DocumentText}" />
+                            </DataTemplate>
+                        </BindableLayout.ItemTemplate>
+                    </VerticalStackLayout>
+                    <Label Text="{Binding DescriptionSource}" Style="{StaticResource Secondary}" />
+                </VerticalStackLayout>
+
+                <Label Text="Top choices from the identification service" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Candidates}">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate x:DataType="vm:CandidateRow">
+                            <Border Style="{StaticResource Card}">
+                                <VerticalStackLayout Spacing="3">
+                                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                                        <Label Grid.Column="0" Text="{Binding ScientificName}" FontAttributes="Italic" FontSize="17" />
+                                        <Label Grid.Column="1" Text="{Binding Score}" FontFamily="OpenSansSemibold" FontSize="17"
+                                               SemanticProperties.Description="{Binding Score, StringFormat='Confidence {0}'}" />
+                                    </Grid>
+                                    <Label Text="{Binding CommonNames}" IsVisible="{Binding HasCommonNames}" />
+                                    <Label Text="{Binding Status}" FontFamily="OpenSansSemibold" />
+                                    <Label Text="{Binding Note}" IsVisible="{Binding HasNote}" LineBreakMode="WordWrap" />
+                                    <Button Text="{Binding OpenLabel}" IsVisible="{Binding CanOpen}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start"
+                                            Command="{Binding Source={RelativeSource AncestorType={x:Type vm:IdentifyViewModel}}, Path=OpenCandidateCommand}" CommandParameter="{Binding .}" />
+                                </VerticalStackLayout>
+                            </Border>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+                <Label Text="{Binding ServiceLine}" Style="{StaticResource Secondary}" />
+
+                <Button Text="Save as a sighting" Command="{Binding SaveAsSightingCommand}" HorizontalOptions="Start" />
+                <Button Text="Identify another plant" Command="{Binding StartOverCommand}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" />
+            </VerticalStackLayout>
+
+            <!-- Earlier identifications, including ones still waiting to be sent -->
+            <VerticalStackLayout Spacing="8" IsVisible="{Binding HasHistory}">
+                <Label Text="Earlier identifications" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding History}">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate x:DataType="vm:HistoryRow">
+                            <Border Style="{StaticResource Card}">
+                                <VerticalStackLayout Spacing="3">
+                                    <Label Text="{Binding When}" FontFamily="OpenSansSemibold" />
+                                    <Label Text="{Binding Summary}" LineBreakMode="WordWrap" />
+                                    <Label Text="{Binding State}" Style="{StaticResource Secondary}" />
+                                    <Grid ColumnDefinitions="Auto,Auto" ColumnSpacing="10">
+                                        <Button Grid.Column="0" Text="Show result" IsVisible="{Binding CanView}" Style="{StaticResource OutlineButton}"
+                                                SemanticProperties.Description="{Binding ViewLabel}"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:IdentifyViewModel}}, Path=ShowHistoryCommand}" CommandParameter="{Binding .}" />
+                                        <Button Grid.Column="1" Text="Delete" Style="{StaticResource OutlineButton}"
+                                                SemanticProperties.Description="{Binding DeleteLabel}"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:IdentifyViewModel}}, Path=DeleteHistoryCommand}" CommandParameter="{Binding .}" />
+                                    </Grid>
+                                </VerticalStackLayout>
+                            </Border>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+                <Label Text="{Binding HistoryNote}" Style="{StaticResource Secondary}" LineBreakMode="WordWrap" />
+                <Button Text="Show all earlier identifications" Command="{Binding ShowAllHistoryListCommand}" IsVisible="{Binding HasMoreHistory}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" />
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

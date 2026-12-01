@@ -1,0 +1,251 @@
+<ContentPage
+    x:Class="KansasWeedId.App.Views.WeedProfilePage"
+    xmlns:vm="clr-namespace:KansasWeedId.App.ViewModels"
+    xmlns:profiles="clr-namespace:KansasWeedId.Core.Profiles;assembly=KansasWeedId.Core"
+    xmlns:data="clr-namespace:KansasWeedId.Core.Data;assembly=KansasWeedId.Core"
+    x:DataType="vm:WeedProfileViewModel"
+    Title="{Binding Title}">
+
+    <ContentPage.Resources>
+        <!-- A paragraph of document text, followed by a warning when the source has a known oddity in it. -->
+        <DataTemplate x:Key="Paragraph" x:DataType="profiles:DocParagraph">
+            <VerticalStackLayout Spacing="6">
+                <Label Text="{Binding Text}" Style="{StaticResource DocumentText}" />
+                <Border Style="{StaticResource Callout}" IsVisible="{Binding HasNote}">
+                    <VerticalStackLayout Spacing="2">
+                        <Label Text="Note on the source document" FontFamily="OpenSansSemibold" />
+                        <Label Text="{Binding Note}" />
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+        </DataTemplate>
+    </ContentPage.Resources>
+
+    <Grid RowDefinitions="*,Auto">
+
+        <ScrollView x:Name="Scroller" Grid.Row="0">
+            <VerticalStackLayout Padding="16,12" Spacing="12" MaximumWidthRequest="760" HorizontalOptions="Start">
+
+                <ActivityIndicator IsRunning="{Binding IsLoading}" IsVisible="{Binding IsLoading}" HorizontalOptions="Start" />
+                <Label Text="{Binding Error}" Style="{StaticResource ErrorText}" IsVisible="{Binding Error, Converter={StaticResource HasText}}" />
+
+                <!-- Nothing below is shown until a profile is loaded, so an error never looks like an empty document. -->
+                <VerticalStackLayout Spacing="12" IsVisible="{Binding HasProfile}">
+
+                    <!-- Header -->
+                    <Label Text="{Binding Title}" Style="{StaticResource Headline}" HorizontalOptions="Start" HorizontalTextAlignment="Start" SemanticProperties.HeadingLevel="Level1" />
+                    <Label Text="{Binding ScientificName}" FontAttributes="Italic" FontSize="16" />
+                    <Border Style="{StaticResource Badge}" HorizontalOptions="Start">
+                        <Label Text="{Binding StatusText}" Style="{StaticResource BadgeText}" />
+                    </Border>
+                    <Label Text="{Binding Citation}" IsVisible="{Binding HasCitation}" Style="{StaticResource Secondary}" />
+                    <Label Text="{Binding Profile.SourceLine}" Style="{StaticResource Secondary}" />
+
+                    <Button Text="Go to control methods" Clicked="OnGoToControl" Style="{StaticResource OutlineButton}" HorizontalOptions="Start"
+                            SemanticProperties.Hint="Scrolls to the Cultural, Mechanical, Chemical and Biological tabs" />
+
+                    <!-- Notes about the name, citation or tables of the source document -->
+                    <VerticalStackLayout Spacing="8" IsVisible="{Binding HasGeneralNotes}" BindableLayout.ItemsSource="{Binding Profile.GeneralNotes}">
+                        <BindableLayout.ItemTemplate>
+                            <DataTemplate x:DataType="data:SourceNote">
+                                <Border Style="{StaticResource Callout}">
+                                    <VerticalStackLayout Spacing="2">
+                                        <Label Text="Note on the source document" FontFamily="OpenSansSemibold" />
+                                        <Label Text="{Binding Note}" />
+                                    </VerticalStackLayout>
+                                </Border>
+                            </DataTemplate>
+                        </BindableLayout.ItemTemplate>
+                    </VerticalStackLayout>
+
+                    <!-- Weeds in the list with similar names -->
+                    <Border Style="{StaticResource Card}" IsVisible="{Binding HasLookAlikes}">
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="Compare with" FontFamily="OpenSansSemibold" />
+                            <Label Text="{Binding SimilarNamesNotice}" />
+                            <VerticalStackLayout Spacing="6" BindableLayout.ItemsSource="{Binding Profile.LookAlikes}">
+                                <BindableLayout.ItemTemplate>
+                                    <DataTemplate x:DataType="profiles:LookAlike">
+                                        <Button Text="{Binding CommonName}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:WeedProfileViewModel}}, Path=OpenWeedCommand}" CommandParameter="{Binding .}" />
+                                    </DataTemplate>
+                                </BindableLayout.ItemTemplate>
+                            </VerticalStackLayout>
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- Description, prevention, control practices -->
+                    <Label Text="{Binding DescriptionHeading}" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                    <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Profile.Description}" BindableLayout.ItemTemplate="{StaticResource Paragraph}" />
+
+                    <Label Text="{Binding PreventionHeading}" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                    <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Profile.PreventionOfSpread}" BindableLayout.ItemTemplate="{StaticResource Paragraph}" />
+
+                    <Label Text="{Binding PracticesHeading}" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                    <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Profile.ControlPractices}" BindableLayout.ItemTemplate="{StaticResource Paragraph}" />
+
+                    <!-- Control tabs: two by two, so they fit a narrow phone and large text -->
+                    <Grid x:Name="Tabs" ColumnDefinitions="*,*" RowDefinitions="Auto,Auto" ColumnSpacing="8" RowSpacing="8" Margin="0,6,0,0">
+                        <Button Grid.Row="0" Grid.Column="0" Text="Cultural" Command="{Binding SelectTabCommand}" CommandParameter="Cultural" Style="{StaticResource TabButton}"
+                                SemanticProperties.Description="{Binding CulturalTabLabel}">
+                            <Button.Triggers>
+                                <DataTrigger TargetType="Button" Binding="{Binding IsCultural}" Value="True">
+                                    <Setter Property="BackgroundColor" Value="{StaticResource Primary}" />
+                                    <Setter Property="TextColor" Value="{StaticResource White}" />
+                                </DataTrigger>
+                            </Button.Triggers>
+                        </Button>
+                        <Button Grid.Row="0" Grid.Column="1" Text="Mechanical" Command="{Binding SelectTabCommand}" CommandParameter="Mechanical" Style="{StaticResource TabButton}"
+                                SemanticProperties.Description="{Binding MechanicalTabLabel}">
+                            <Button.Triggers>
+                                <DataTrigger TargetType="Button" Binding="{Binding IsMechanical}" Value="True">
+                                    <Setter Property="BackgroundColor" Value="{StaticResource Primary}" />
+                                    <Setter Property="TextColor" Value="{StaticResource White}" />
+                                </DataTrigger>
+                            </Button.Triggers>
+                        </Button>
+                        <Button Grid.Row="1" Grid.Column="0" Text="Chemical" Command="{Binding SelectTabCommand}" CommandParameter="Chemical" Style="{StaticResource TabButton}"
+                                SemanticProperties.Description="{Binding ChemicalTabLabel}">
+                            <Button.Triggers>
+                                <DataTrigger TargetType="Button" Binding="{Binding IsChemical}" Value="True">
+                                    <Setter Property="BackgroundColor" Value="{StaticResource Primary}" />
+                                    <Setter Property="TextColor" Value="{StaticResource White}" />
+                                </DataTrigger>
+                            </Button.Triggers>
+                        </Button>
+                        <Button Grid.Row="1" Grid.Column="1" Text="Biological" Command="{Binding SelectTabCommand}" CommandParameter="Biological" Style="{StaticResource TabButton}"
+                                SemanticProperties.Description="{Binding BiologicalTabLabel}">
+                            <Button.Triggers>
+                                <DataTrigger TargetType="Button" Binding="{Binding IsBiological}" Value="True">
+                                    <Setter Property="BackgroundColor" Value="{StaticResource Primary}" />
+                                    <Setter Property="TextColor" Value="{StaticResource White}" />
+                                </DataTrigger>
+                            </Button.Triggers>
+                        </Button>
+                    </Grid>
+
+                    <!-- Cultural -->
+                    <VerticalStackLayout Spacing="8" IsVisible="{Binding IsCultural}">
+                        <Label Text="Cultural Control" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                        <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Profile.CulturalControl}" BindableLayout.ItemTemplate="{StaticResource Paragraph}" />
+                    </VerticalStackLayout>
+
+                    <!-- Mechanical -->
+                    <VerticalStackLayout Spacing="8" IsVisible="{Binding IsMechanical}">
+                        <Label Text="Mechanical Control" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                        <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Profile.MechanicalControl}" BindableLayout.ItemTemplate="{StaticResource Paragraph}" />
+                    </VerticalStackLayout>
+
+                    <!-- Chemical -->
+                    <VerticalStackLayout Spacing="10" IsVisible="{Binding IsChemical}">
+                        <Label Text="Chemical Control" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+
+                        <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Profile.ChemicalText}" BindableLayout.ItemTemplate="{StaticResource Paragraph}" />
+
+                        <VerticalStackLayout Spacing="0" IsVisible="{Binding HasHerbicides}">
+                            <Grid ColumnDefinitions="*,Auto" Padding="0,6" ColumnSpacing="12">
+                                <Label Grid.Column="0" Text="Herbicide" FontFamily="OpenSansSemibold" />
+                                <Label Grid.Column="1" Text="Mode of Action" FontFamily="OpenSansSemibold" />
+                            </Grid>
+                            <VerticalStackLayout BindableLayout.ItemsSource="{Binding Profile.Herbicides}">
+                                <BindableLayout.ItemTemplate>
+                                    <DataTemplate x:DataType="profiles:HerbicideLine">
+                                        <Grid ColumnDefinitions="*,Auto" Padding="0,6" ColumnSpacing="12" Style="{StaticResource TableRow}"
+                                              SemanticProperties.Description="{Binding Name}" SemanticProperties.Hint="{Binding Group, StringFormat='Mode of action {0}'}">
+                                            <Label Grid.Column="0" Text="{Binding Name}" />
+                                            <Label Grid.Column="1" Text="{Binding Group}" HorizontalTextAlignment="End" WidthRequest="110" />
+                                        </Grid>
+                                    </DataTemplate>
+                                </BindableLayout.ItemTemplate>
+                            </VerticalStackLayout>
+                        </VerticalStackLayout>
+
+                        <!-- Spray timing -->
+                        <Label Text="Spray timing" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level3" />
+                        <Label Text="{Binding Profile.TimingMessage}" IsVisible="{Binding HasTimingMessage}" FontFamily="OpenSansSemibold" />
+
+                        <VerticalStackLayout Spacing="4" IsVisible="{Binding HasDocumentTiming}">
+                            <Label Text="{Binding DocumentTimingCaption}" Style="{StaticResource Secondary}" />
+                            <Label Text="{Binding Profile.DocumentTiming}" Style="{StaticResource DocumentText}" />
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Spacing="8" IsVisible="{Binding HasGuideTiming}">
+                            <Label Text="{Binding RatesNotice}" />
+                            <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Profile.Timing}">
+                                <BindableLayout.ItemTemplate>
+                                    <DataTemplate x:DataType="profiles:TimingLine">
+                                        <Border Style="{StaticResource Card}">
+                                            <VerticalStackLayout Spacing="2">
+                                                <!-- Captions are the guide's own column headings, so every figure keeps its unit. -->
+                                                <Label Text="{Binding Source={RelativeSource AncestorType={x:Type vm:WeedProfileViewModel}}, Path=Profile.ActiveIngredientHeading}" Style="{StaticResource Secondary}" />
+                                                <Label Text="{Binding ActiveIngredients}" FontFamily="OpenSansSemibold" />
+                                                <Label Text="{Binding Source={RelativeSource AncestorType={x:Type vm:WeedProfileViewModel}}, Path=Profile.ProductHeading}" Style="{StaticResource Secondary}" Margin="0,6,0,0" />
+                                                <Label Text="{Binding ProductAndRate}" />
+                                                <Label Text="{Binding Source={RelativeSource AncestorType={x:Type vm:WeedProfileViewModel}}, Path=Profile.CommentsHeading}" Style="{StaticResource Secondary}" Margin="0,6,0,0" />
+                                                <Label Text="{Binding Comments}" Style="{StaticResource DocumentText}" />
+                                                <Label Text="{Binding NotOnKdaList}" IsVisible="{Binding HasNotOnKdaList}" FontFamily="OpenSansSemibold" Margin="0,6,0,0" />
+                                                <Label Text="{Binding GuideHeading, StringFormat='Listed in the guide under: {0}'}" Margin="0,6,0,0"
+                                                       IsVisible="{Binding GuideHeading, Converter={StaticResource HasText}}" />
+                                                <Label Text="{Binding TableTitle, StringFormat='Table: {0}'}" Style="{StaticResource Secondary}" Margin="0,6,0,0" />
+                                                <Label Text="{Binding PageReference}" Style="{StaticResource Secondary}" />
+                                            </VerticalStackLayout>
+                                        </Border>
+                                    </DataTemplate>
+                                </BindableLayout.ItemTemplate>
+                            </VerticalStackLayout>
+                            <Label Text="{Binding Profile.UncoveredHerbicides}" IsVisible="{Binding HasUncoveredHerbicides}" FontFamily="OpenSansSemibold" />
+                            <Label Text="Footnotes to the guide's tables" FontFamily="OpenSansSemibold" Margin="0,6,0,0" />
+                            <VerticalStackLayout Spacing="4" BindableLayout.ItemsSource="{Binding Profile.TimingFootnotes}">
+                                <BindableLayout.ItemTemplate>
+                                    <DataTemplate x:DataType="x:String">
+                                        <Label Text="{Binding .}" Style="{StaticResource Secondary}" />
+                                    </DataTemplate>
+                                </BindableLayout.ItemTemplate>
+                            </VerticalStackLayout>
+                            <Label Text="{Binding Profile.TimingSourceLine}" Style="{StaticResource Secondary}" />
+                        </VerticalStackLayout>
+                    </VerticalStackLayout>
+
+                    <!-- Biological -->
+                    <VerticalStackLayout Spacing="8" IsVisible="{Binding IsBiological}">
+                        <Label Text="Biological Control" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                        <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Profile.BiologicalControl}">
+                            <BindableLayout.ItemTemplate>
+                                <DataTemplate x:DataType="profiles:BiologicalBlock">
+                                    <VerticalStackLayout Spacing="6">
+                                        <Label Text="{Binding Paragraph}" Style="{StaticResource DocumentText}" IsVisible="{Binding IsAgentList, Converter={StaticResource Not}}" />
+                                        <Border Style="{StaticResource Callout}" IsVisible="{Binding HasNote}">
+                                            <VerticalStackLayout Spacing="2">
+                                                <Label Text="Note on the source document" FontFamily="OpenSansSemibold" />
+                                                <Label Text="{Binding Note}" />
+                                            </VerticalStackLayout>
+                                        </Border>
+                                        <VerticalStackLayout IsVisible="{Binding IsAgentList}" BindableLayout.ItemsSource="{Binding Agents}">
+                                            <BindableLayout.ItemTemplate>
+                                                <DataTemplate x:DataType="profiles:AgentLine">
+                                                    <Grid ColumnDefinitions="*,*" Padding="0,6" ColumnSpacing="12" Style="{StaticResource TableRow}">
+                                                        <Label Grid.Column="0" Text="{Binding ScientificName}" FontAttributes="Italic" />
+                                                        <Label Grid.Column="1" Text="{Binding CommonName}" />
+                                                    </Grid>
+                                                </DataTemplate>
+                                            </BindableLayout.ItemTemplate>
+                                        </VerticalStackLayout>
+                                    </VerticalStackLayout>
+                                </DataTemplate>
+                            </BindableLayout.ItemTemplate>
+                        </VerticalStackLayout>
+                    </VerticalStackLayout>
+
+                    <Label Text="{Binding Profile.SourceLine}" Style="{StaticResource Secondary}" Margin="0,8,0,16" />
+                </VerticalStackLayout>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- Stays on screen for as long as the Chemical tab is open, however far the page is scrolled. -->
+        <Border Grid.Row="1" Style="{StaticResource LabelNotice}" IsVisible="{Binding ShowLabelNotice}" Margin="8,4,8,8">
+            <Label Text="{Binding LabelNotice}" Style="{StaticResource LabelNoticeText}" />
+        </Border>
+    </Grid>
+
+</ContentPage>

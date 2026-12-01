@@ -1,0 +1,195 @@
+Sources read: 20 PDFs (18 control, 1 federal, 1 timing)
+Weeds: 18 (16 state noxious, 2 county option)
+
+WEED | SCIENTIFIC NAME AS PRINTED | STATUS | K.A.R. | REVISED | HERBICIDES (groups) | BIO AGENTS | FLOWERING / FRUITING | LIFE CYCLE | NOTES
+Amur honeysuckle | Lonicera maackii (Rupr.) Maxim. | state noxious | K.A.R. 4-8-27(n) | Revised April 2025 | 5 (2,4,9) | 0 | Apr-Jun / Sep-Oct | perennial | 0
+Bur ragweed | Ambrosia grayii (A. Nelson) Shinners | state noxious | K.A.R. 4-8-32 | Revised May 20, 2020 | 5 (4) | 0 | Sep-frost / Sep-frost | perennial | 2
+Canada thistle | Cirsium arvense (L.) Scop. | state noxious | K.A.R. 4-8-33 | Revised May 20, 2020 | 10 (2,4,9,19) | 2 | Jun-Aug / Jul-frost | perennial | 0
+Common teasel | Dipsacus fullonum L. | state noxious | K.A.R. 4-8-27(o) | Revised April 2025 | 5 (2,4,9) | 0 | Jun-Oct / Jul-Oct | biennial, short-lived perennial, summer annual | 0
+Cutleaf teasel | Dipsacus laciniatus L. | state noxious | K.A.R. 4-8-27(p) | Revised April 2025 | 6 (2,4,9) | 0 | Jun-Oct / Jul-Oct | biennial, short-lived perennial, summer annual | 0
+Diffuse knapweed | Centaurea diffusa Lam. | state noxious | K.A.R. 4-8-27(m) | Revised April 2025 | 6 (4) | 8 | Jul-frost / Aug-frost | biennial, short-lived perennial | 1
+Field bindweed | Convolvulus arvensis L. | state noxious | K.A.R. 4-8-29 | Revised May 20, 2020 | 9 (2,4,9,19,22) | 2 | Jun-Aug / Aug-Oct | perennial | 0
+Hoary cress | Lepidium draba L. | state noxious | K.A.R. 4-8-27(d) | Revised April 2025 | 5 (2,4) | 0 | May-Jul / Jun-Aug | perennial | 1
+Johnsongrass | Sorghum halepense (L.) Pers. | state noxious | K.A.R. 4-8-28 | Revised May 20, 2020 | 13 (1,2,9) | 0 | May-frost / Jun-frost | perennial | 2
+Kudzu | Pueraria montana var. lobata (Willd.) Maesen & S.M. Almeida ex Sanjapp & Predeep | state noxious | K.A.R. 4-8-37 | Revised May 20, 2020 | 5 (4,7,9) | 0 | Aug-Oct / Aug-Oct | perennial | 1
+Leafy spurge | Euphorbia virgata Waldst. & Kit. | state noxious | K.A.R. 4-8-34 | Revised May 20, 2020 | 6 (2,4,9,19) | 8 | May-Sep / Jun-Oct | perennial | 2
+Musk thistle | Carduus nutans L. | state noxious | K.A.R. 4-8-27 | Revised May 20, 2020 | 10 (2,4,19) | 3 | May-Sep / May-frost | biennial, winter annual, short-lived perennial | 1
+Quackgrass | Elymus repens (L.) Gould | state noxious | K.A.R. 4-8-35 | Revised May 20, 2020 | 6 (1,2,9,22) | 0 | Jun-Aug / Jul-Oct | perennial | 0
+Russian knapweed | Rhaponticum repens (L.) Hidalgo | state noxious | K.A.R. 4-8-31 | Revised May 20, 2020 | 8 (2,4,9) | 3 | Jun-Aug / Aug-Sep | perennial | 0
+Sericea lespedeza | Lespedeza cuneata (Dum. Cours.) G. Don | state noxious | K.A.R. 4-8-27(k) | Revised April 2025 | 5 (2,4) | 0 | Aug-frost / Sep-frost | perennial | 0
+Spotted knapweed | Centaurea stoebe L. | state noxious | K.A.R. 4-8-27(l) | Revised April 2025 | 6 (4) | 9 | Jul-frost / Aug-frost | biennial, short-lived perennial | 1
+Bull thistle | Cirsium vulgare Zouhar, Kris. | county option (Atchison) | (none printed) | April 20, 2023 | 9 (2,4,19) | 1 | Jul-Sep / - | biennial | 4
+Caucasian bluestem | Bothriochloa bladhii (Retz.) S.T.Blake | county option (Greenwood) | (none printed) | Revised May 10, 2021 | 2 (2,9) | 0 | Jun-Jul / - | perennial | 2
+
+Herbicide rows: 121; distinct printed names: 31; distinct active ingredients: 28
+Biological agents: 36
+Mode-of-action advice sentence in: Field bindweed, Hoary cress
+Application timing in the control document itself: Amur honeysuckle
+"Must be used together" rule in 12 of 18; without it: Common teasel, Cutleaf teasel, Diffuse knapweed, Musk thistle, Spotted knapweed, Bull thistle
+
+SOURCE NOTES
+- Bur ragweed [manual]: The species name is printed "grayii" with a double i. ITIS and USDA PLANTS spell it Ambrosia grayi. Kept as printed. Quote: "Ambrosia grayii"
+- Bur ragweed [manual]: The Description has a closing parenthesis with no opening one. This is how the document prints it. Quote: "toward the base of the stem), broadly ovate"
+- Diffuse knapweed [manual]: The Control Practices section says both that the roots and the flowers must be destroyed and that only the flower needs to be destroyed. Both statements are in the document; ask the county weed director which applies. Quote: "only the flower needs to be destroyed for control"
+- Hoary cress [auto]: This paragraph is printed twice in the Mechanical Control section. Both are kept. Quote: "It is important to clean hoary cress roots and root fragments from equipment before entering uninfested areas of the field or other fields to prevent the spr..."
+- Johnsongrass [manual]: The herbicide table prints primisulfuron with mode-of-action group 1, while every other sulfonylurea in the same table is printed as group 2. Kept as printed; confirm with KDA or the product label before relying on it for rotation.
+- Johnsongrass [manual]: The stray ", ." in the Description is printed this way in the document. Quote: "about 2 mm long, ."
+- Kudzu [manual]: The authority is printed "ex Sanjapp & Predeep"; ITIS and USDA PLANTS give "ex Sanjappa & Predeep". Kept as printed. Quote: "Sanjapp & Predeep"
+- Leafy spurge [manual]: The document names leafy spurge Euphorbia virgata Waldst. & Kit. USDA PLANTS lists leafy spurge as Euphorbia esula L. Kept as printed; both names are matched during identification. Quote: "Euphorbia virgata Waldst. & Kit."
+- Leafy spurge [manual]: The flowering sentence and the double period after "entire" are printed this way in the document; they are not import errors. Quote: "Flowering May -September and; fruiting June-October."
+- Musk thistle [manual]: This 2020 document prints K.A.R. 4-8-27 with no subsection letter. The 2025 documents use K.A.R. 4-8-27(d) through (p) for other weeds. The citation is stored as printed and may have been superseded.
+- Spotted knapweed [manual]: The Control Practices section says both that the roots and the flowers must be destroyed and that only the flower needs to be destroyed. Both statements are in the document; ask the county weed director which applies. Quote: "only the flower needs to be destroyed for control"
+- Bull thistle [auto]: The date is printed without the word "Revised"; it is stored as the revision date. Quote: "April 20, 2023"
+- Bull thistle [auto]: No K.A.R. citation is printed in this document.
+- Bull thistle [auto]: The Control Practices section names "musk thistle", which is not the subject of this document. This looks like a copy-paste slip in the source. The sentence is kept exactly as printed. Quote: "Because musk thistle is a biennial or short-lived perennial, you may be able to use mechanical controls alone as a control option because only the flower nee..."
+- Bull thistle [manual]: The text printed after the species name, "Zouhar, Kris.", reads like the author of a literature reference rather than a botanical authority (ITIS gives Cirsium vulgare (Savi) Ten.). Kept as printed. Quote: "Cirsium vulgare Zouhar, Kris."
+- Caucasian bluestem [auto]: No K.A.R. citation is printed in this document.
+- Caucasian bluestem [auto]: The Cultural Control section names "bur ragweed", which is not the subject of this document. This looks like a copy-paste slip in the source. The sentence is kept exactly as printed. Quote: "Frequent surveys of pastures, feeding areas, fence lines and other susceptible areas for new infestations and the quick removal of any new plants will preven..."
+
+FEDERAL QUARANTINE (federalnoxiousweeds.pdf, via federal/federalnoxiousweeds.transcript.txt)
+- (a) Aquatic and wetland weeds: 19 regulated entries (0 whole genera, 0 below species rank)
+- (b) Parasitic weeds: 5 regulated entries (5 whole genera, 0 below species rank)
+- (c) Terrestrial weeds: 87 regulated entries (0 whole genera, 3 below species rank)
+- Cuscuta: 50 excepted species, kept out of the regulated list
+- Orobanche: 13 excepted species, kept out of the regulated list
+- Movement prohibition: "In order to prevent, retard, suppress, and control the spread of plant pests, the movement of all weeds identified in 7 CFR 360.200 and listed herein into the State of Kansas from any other state of the United States, by any person is prohibited. Further, the movement of all such weeds within the State of Kansas by any person is prohibited."
+
+SPRAY TIMING (kstate/2026-chemical-weed-control-for-field-crops-pastures-rangeland-and-noncropland_CHEMWEEDGUIDE.pdf): 60 rows
+- "Common and cutleaf teasel" -> common-teasel, cutleaf-teasel: 5 rows, printed p. 136
+- "Old World Bluestems" -> caucasian-bluestem: 2 rows, printed p. 138
+- "BUR RAGWEED (WOOLLY LEAF BURSAGE)" -> bur-ragweed: 5 rows, printed p. 149
+- "CANADA THISTLE" -> canada-thistle: 8 rows, printed p. 149, 150
+- "FIELD BINDWEED" -> field-bindweed: 10 rows, printed p. 150, 151
+- "JOHNSONGRASS" -> johnsongrass: 9 rows, printed p. 151
+- "MUSK THISTLE" -> musk-thistle: 14 rows, printed p. 152, 153
+- "SERICEA LESPEDEZA" -> sericea-lespedeza: 7 rows, printed p. 153
+- No timing loaded for: Diffuse knapweed, Hoary cress, Kudzu, Leafy spurge, Quackgrass, Russian knapweed, Spotted knapweed, Bull thistle
+
+NAMES FOR MATCHING: 657 (314 for the weeds, 343 for federal entries); retrieved 2026-12-01T05:17:50Z
+- uncertain: Cirsium lanceolatum -> bull-thistle (synonym, ITIS + USDA PLANTS) ITIS lists this as a misapplied name ((L.) Scop., non Hill); the name properly belongs to another plant.
+- uncertain: Franseria tomentosa -> bur-ragweed (synonym, ITIS + USDA PLANTS) USDA PLANTS files this name under a different plant (Franseria tomentosa (Nutt.) A. Nelson, non A. Gray, symbol AMTO3).
+- uncertain: Convolvulus incanus -> field-bindweed (synonym, ITIS + USDA PLANTS) ITIS lists this as a misapplied name (auct. non Vahl); the name properly belongs to another plant.
+- uncertain: Andropogon arundinaceus -> johnsongrass (synonym, ITIS) ITIS also uses this name for another plant (Andropogon arundinaceus P. J. Bergius, TSN 796880, a synonym of Capeochloa arundinacea).
+- uncertain: Pueraria montana -> kudzu (rollup, manual) The regulated plant is Pueraria montana var. lobata. An identification at species rank does not show which variety or subspecies it is.
+- uncertain: Euphorbia angustifolia -> leafy-spurge (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia angustifolia Parodi, TSN 1030971, a synonym of Euphorbia parodii).
+- uncertain: Euphorbia gracilis -> leafy-spurge (synonym, ITIS) USDA PLANTS files this name under a different plant (Euphorbia gracilis Boiss., symbol EUEX6).
+- uncertain: Euphorbia intermedia -> leafy-spurge (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia intermedia Hochst. ex Boiss., TSN 1030287, a synonym of Euphorbia inaequilatera).
+- uncertain: Euphorbia obscura -> leafy-spurge (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia obscura Loisel., TSN 1028635, a synonym of Euphorbia falcata ssp. falcata).
+- uncertain: Euphorbia persica -> leafy-spurge (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia persica C.A. Mey. ex Boiss., TSN 1031598, a synonym of Euphorbia heteradena).
+- uncertain: Euphorbia pinifolia -> leafy-spurge (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia pinifolia Willd., TSN 1031618, a synonym of Euphorbia aleppica).
+- uncertain: Euphorbia racemosa -> leafy-spurge (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia racemosa E. Mey. ex Boiss., TSN 1028716, a synonym of Euphorbia spartaria).
+- uncertain: Tithymalus linifolius -> leafy-spurge (synonym, ITIS) ITIS also uses this name for another plant (Tithymalus linifolius (Nath. ex L.) Klotzsch & Garcke, TSN 1031707, a synonym of Euphorbia segetalis var. pinea).
+- uncertain: Tithymalus virgatus -> leafy-spurge (synonym, ITIS) ITIS also uses this name for another plant (Tithymalus virgatus (Desf.) Haw., TSN 1032036, a synonym of Euphorbia lamarckii).
+- uncertain: Agropyron subulatum -> quackgrass (synonym, ITIS) USDA PLANTS files this name under a different plant (Agropyron subulatum (Banks & Sol.) Roem. & Schult., symbol LOSU10).
+- uncertain: Agropyron vaillantianum -> quackgrass (synonym, ITIS) USDA PLANTS files this name under a different plant (Agropyron vaillantianum (Wulfen & Schreb.) Trautv. ex Besser, symbol ELPS).
+- uncertain: Triticum subulatum -> quackgrass (synonym, ITIS) ITIS also uses this name for another plant (Triticum subulatum (Pomel) Durand & Schinz, TSN 796253, a synonym of Aegilops ventricosa).
+- uncertain: Leuzea repens -> russian-knapweed (manual, manual) Newer combination used by some checklists for Rhaponticum repens / Acroptilon repens; not listed by ITIS or USDA PLANTS.
+- uncertain: Acosta maculosa -> spotted-knapweed (synonym, ITIS + USDA PLANTS) ITIS lists this as a misapplied name (auct. non (Lam.) Holub); the name properly belongs to another plant.
+- uncertain: Centaurea maculosa -> spotted-knapweed (synonym, ITIS + USDA PLANTS) ITIS lists this as a misapplied name (auct. non Lam.); the name properly belongs to another plant.
+- uncertain: Acacia arabica -> fed-acacia-nilotica (synonym, USDA PLANTS) USDA PLANTS groups this with Acacia nilotica under Vachellia nilotica, which may cover more than the regulated plant.
+- uncertain: Mimosa nilotica -> fed-acacia-nilotica (synonym, USDA PLANTS) USDA PLANTS groups this with Acacia nilotica under Vachellia nilotica, which may cover more than the regulated plant.
+- uncertain: Vachellia nilotica -> fed-acacia-nilotica (accepted, ITIS + Pl@ntNet + USDA PLANTS) ITIS treats Acacia nilotica as a synonym of Vachellia nilotica, which may cover more than the regulated plant.
+- uncertain: Eupatorium glandulosum -> fed-ageratina-adenophora (synonym, ITIS + USDA PLANTS) USDA PLANTS files this name under a different plant (Eupatorium glandulosum Michx., symbol EUALA).
+- uncertain: Alternanthera repens -> fed-alternanthera-sessilis (synonym, ITIS) USDA PLANTS files this name under a different plant (Alternanthera repens (L.) Link, non J.F. Gmel., symbol ALPU3).
+- uncertain: Avena ludoviciana -> fed-avena-sterilis (synonym, ITIS) USDA PLANTS files this name under a different plant (Avena ludoviciana Durieu, symbol AVSTL3).
+- uncertain: Avena persica -> fed-avena-sterilis (synonym, ITIS) USDA PLANTS files this name under a different plant (Avena persica Steud., symbol AVSTL3).
+- uncertain: Avena sterilis var. ludoviciana -> fed-avena-sterilis (synonym, ITIS) USDA PLANTS files this name under a different plant (Avena sterilis L. var. ludoviciana (Durieu) Nyman, symbol AVSTL3).
+- uncertain: Carthamus oxyacanthus -> fed-carthamus-oxyacantha (accepted, ITIS + USDA PLANTS) ITIS treats Carthamus oxyacantha as a synonym of Carthamus oxyacanthus, which may cover more than the regulated plant.
+- uncertain: Pontederia azurea -> fed-eichhornia-azurea (accepted, ITIS + Pl@ntNet) ITIS treats Eichhornia azurea as a synonym of Pontederia azurea, which may cover more than the regulated plant.
+- uncertain: Euphorbia affinis -> fed-euphorbia-terracina (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia affinis (Klotzsch & Garcke) Boiss., TSN 1031207, a synonym of Euphorbia centunculoides).
+- uncertain: Euphorbia diversifolia -> fed-euphorbia-terracina (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia diversifolia Willd. ex Boiss., TSN 1030797, a synonym of Euphorbia pulcherrima).
+- uncertain: Euphorbia italica -> fed-euphorbia-terracina (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia italica Salzm. ex Boiss., TSN 1030277, a synonym of Euphorbia medicaginea).
+- uncertain: Euphorbia leiosperma -> fed-euphorbia-terracina (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia leiosperma (Klotzsch & Garcke) Boiss., TSN 1030593, a synonym of Euphorbia obliqua).
+- uncertain: Euphorbia obtusifolia -> fed-euphorbia-terracina (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia obtusifolia Poir., TSN 1030552, a synonym of Euphorbia lamarckii).
+- uncertain: Euphorbia provincialis -> fed-euphorbia-terracina (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia provincialis Noë ex Nyman, TSN 1028848, a synonym of Euphorbia glareosa).
+- uncertain: Euphorbia purpurascens -> fed-euphorbia-terracina (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia purpurascens Deysson, TSN 1028889, a synonym of Euphorbia falcata ssp. falcata).
+- uncertain: Euphorbia ramosissima -> fed-euphorbia-terracina (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia ramosissima Hook. & Arn., TSN 1028796, a synonym of Euphorbia sparrmanii).
+- uncertain: Euphorbia trapezoidalis -> fed-euphorbia-terracina (synonym, ITIS) ITIS also uses this name for another plant (Euphorbia trapezoidalis Boiss., TSN 1029163, a synonym of Euphorbia edmondii).
+- uncertain: Imperata caudata -> fed-imperata-brasiliensis (synonym, ITIS) ITIS also uses this name for another plant (Imperata caudata (G. Mey.) Trin., TSN 790714, a synonym of Imperata contracta).
+- uncertain: Imperata arundinacea -> fed-imperata-cylindrica (synonym, USDA PLANTS) USDA PLANTS groups this with Imperata cylindrica under Imperata cylindrica, which may cover more than the regulated plant.
+- uncertain: Lagurus cylindricus -> fed-imperata-cylindrica (synonym, USDA PLANTS) USDA PLANTS groups this with Imperata cylindrica under Imperata cylindrica, which may cover more than the regulated plant.
+- uncertain: Melaleuca leucadendra -> fed-melaleuca-quinquenervia (synonym, USDA PLANTS) USDA PLANTS lists this as a misapplied name (Melaleuca leucadendra auct. non (L.) L.).
+- uncertain: Melaleuca leucadendron -> fed-melaleuca-quinquenervia (synonym, USDA PLANTS) USDA PLANTS lists this as a misapplied name (Melaleuca leucadendron auct. non (L.) L., orth. var.).
+- uncertain: Mimosa pigra -> fed-mimosa-pigra-var-pigra (rollup, manual + ITIS) The regulated plant is Mimosa pigra var. pigra. An identification at species rank does not show which variety or subspecies it is.
+- uncertain: Pontederia hastata -> fed-monochoria-hastata (accepted, ITIS + Pl@ntNet) ITIS treats Monochoria hastata as a synonym of Pontederia hastata, which may cover more than the regulated plant.
+- uncertain: Monochoria vaginalis var. pauciflora -> fed-monochoria-vaginalis (synonym, USDA PLANTS) USDA PLANTS groups this with Monochoria vaginalis under Monochoria vaginalis, which may cover more than the regulated plant.
+- uncertain: Pontederia vaginalis -> fed-monochoria-vaginalis (accepted, ITIS + Pl@ntNet + USDA PLANTS) ITIS treats Monochoria vaginalis as a synonym of Pontederia vaginalis, which may cover more than the regulated plant.
+- uncertain: Stipa macrathera -> fed-nassella-trichotoma (synonym, ITIS) ITIS also uses this name for another plant (Stipa macrathera Phil., TSN 795567, a synonym of Nassella macrathera).
+- uncertain: Paspalum brunneum -> fed-paspalum-scrobiculatum (synonym, ITIS) ITIS also uses this name for another plant (Paspalum brunneum Mez, TSN 793134, a synonym of Paspalum coryphaeum).
+- uncertain: Paspalum confertum -> fed-paspalum-scrobiculatum (synonym, ITIS) ITIS also uses this name for another plant (Paspalum confertum Willd. ex Steud., TSN 793182, a synonym of Paspalum candidum).
+- uncertain: Cenchrus clandestinus -> fed-pennisetum-clandestinum (accepted, ITIS + Pl@ntNet + USDA PLANTS) ITIS treats Pennisetum clandestinum as a synonym of Cenchrus clandestinus, which may cover more than the regulated plant.
+- uncertain: Cenchrus macrourus -> fed-pennisetum-macrourum (accepted, ITIS) ITIS treats Pennisetum macrourum as a synonym of Cenchrus macrourus, which may cover more than the regulated plant.
+- uncertain: Pennisetum quartinianum -> fed-pennisetum-macrourum (synonym, USDA PLANTS) USDA PLANTS groups this with Pennisetum macrourum under Pennisetum macrourum, which may cover more than the regulated plant.
+- uncertain: Cenchrus pedicellatus -> fed-pennisetum-pedicellatum (accepted, ITIS + Pl@ntNet) ITIS treats Pennisetum pedicellatum as a synonym of Cenchrus pedicellatus, which may cover more than the regulated plant.
+- uncertain: Cenchrus polystachios -> fed-pennisetum-polystachion (accepted, ITIS + USDA PLANTS) ITIS treats Pennisetum polystachion as a synonym of Cenchrus polystachios, which may cover more than the regulated plant.
+- uncertain: Pennisetum polystachyon -> fed-pennisetum-polystachion (synonym, USDA PLANTS) USDA PLANTS groups this with Pennisetum polystachion under Pennisetum polystachion, which may cover more than the regulated plant.
+- uncertain: Neltuma velutina -> fed-prosopis-articulata (synonym, USDA PLANTS) USDA PLANTS groups this with Prosopis articulata under Prosopis velutina, which may cover more than the regulated plant.
+- uncertain: Prosopis chilensis var. velutina -> fed-prosopis-articulata (synonym, USDA PLANTS) USDA PLANTS groups this with Prosopis articulata under Prosopis velutina, which may cover more than the regulated plant.
+- uncertain: Prosopis juliflora -> fed-prosopis-articulata (synonym, USDA PLANTS) USDA PLANTS lists this as a misapplied name (Prosopis juliflora auct. non (Sw.) DC. p.p.).
+- uncertain: Prosopis juliflora var. articulata -> fed-prosopis-articulata (synonym, USDA PLANTS) USDA PLANTS groups this with Prosopis articulata under Prosopis velutina, which may cover more than the regulated plant.
+- uncertain: Prosopis juliflora var. velutina -> fed-prosopis-articulata (synonym, USDA PLANTS) USDA PLANTS groups this with Prosopis articulata under Prosopis velutina, which may cover more than the regulated plant.
+- uncertain: Prosopis velutina -> fed-prosopis-articulata (accepted, ITIS + USDA PLANTS) ITIS treats Prosopis articulata as a synonym of Prosopis velutina, which may cover more than the regulated plant.
+- uncertain: Prosopis reptans -> fed-prosopis-reptans-var-reptans (rollup, manual) The regulated plant is Prosopis reptans var. reptans. An identification at species rank does not show which variety or subspecies it is.
+- uncertain: Rubus plicatus -> fed-rubus-fruticosus (accepted, ITIS) ITIS treats Rubus fruticosus as a synonym of Rubus plicatus, which may cover more than the regulated plant.
+- uncertain: Saccharum biflorum -> fed-saccharum-spontaneum (synonym, ITIS) USDA PLANTS files this name under a different plant (Saccharum biflorum Forssk., symbol SASPA2).
+- uncertain: Salvinia natans -> fed-salvinia-auriculata (synonym, USDA PLANTS) USDA PLANTS lists this as a misapplied name (Salvinia natans auct. non (L.) All.).
+- uncertain: Salvinia rotundifolia -> fed-salvinia-auriculata (synonym, ITIS + USDA PLANTS) USDA PLANTS files this name under a different plant (Salvinia rotundifolia auct. non Willd., symbol SAMI7).
+- uncertain: Panicum pumilum -> fed-setaria-pumila-subsp-pallidefusca (synonym, USDA PLANTS) USDA PLANTS lists this as a misapplied name (Panicum pumilum auct. non Poir.).
+- uncertain: Setaria glauca var. pallidefusca -> fed-setaria-pumila-subsp-pallidefusca (synonym, USDA PLANTS) USDA PLANTS groups this with Setaria pumila subsp. pallidefusca under Setaria pumila ssp. pallidefusca, which may cover more than the regulated plant.
+- uncertain: Setaria glauca var. pallidifusca -> fed-setaria-pumila-subsp-pallidefusca (synonym, USDA PLANTS) USDA PLANTS groups this with Setaria pumila subsp. pallidefusca under Setaria pumila ssp. pallidefusca, which may cover more than the regulated plant.
+- uncertain: Setaria pallide-fusca -> fed-setaria-pumila-subsp-pallidefusca (accepted, ITIS) ITIS treats Setaria pumila ssp. pallide-fusca as a synonym of Setaria pallide-fusca, which may cover more than the regulated plant.
+- uncertain: Setaria pallidefusca -> fed-setaria-pumila-subsp-pallidefusca (synonym, USDA PLANTS) USDA PLANTS groups this with Setaria pumila subsp. pallidefusca under Setaria pumila ssp. pallidefusca, which may cover more than the regulated plant.
+- uncertain: Setaria pallidifusca -> fed-setaria-pumila-subsp-pallidefusca (synonym, USDA PLANTS) USDA PLANTS groups this with Setaria pumila subsp. pallidefusca under Setaria pumila ssp. pallidefusca, which may cover more than the regulated plant.
+- uncertain: Setaria pumila -> fed-setaria-pumila-subsp-pallidefusca (rollup, manual) The regulated plant is Setaria pumila subsp. pallidefusca. An identification at species rank does not show which variety or subspecies it is.
+- uncertain: Setaria pumila ssp. pallidifusca -> fed-setaria-pumila-subsp-pallidefusca (synonym, USDA PLANTS) USDA PLANTS groups this with Setaria pumila subsp. pallidefusca under Setaria pumila ssp. pallidefusca, which may cover more than the regulated plant.
+- uncertain: Solanum houstonii -> fed-solanum-tampicense (synonym, USDA PLANTS) USDA PLANTS lists this as a misapplied name (Solanum houstonii Dunel 1813, non Martyn 1807).
+
+MANUAL KEY FACETS (from the Description sections; please review)
+- Amur honeysuckle: form = shrub; flower colour = white
+    shrub: "Amur honeysuckle (Lonicera maackii (Rupr.) Maxim.) is a multi-stemmed shrub that grows to 15 feet high."
+    white: "Flowers are white, tubular, two-lipped, and grow in pairs from the leaf axils."
+- Bur ragweed: form = forb; flower colour = (none found)
+    forb: "Bur ragweed is a native, erect, perennial forb, 1-2 feet tall, that reproduces by underground root-stocks and seeds."
+- Canada thistle: form = forb; flower colour = white, pink, purple
+    forb: "Canada thistle is a perennial forb native to Europe."
+    white, pink, purple: "Flowers are pink to purple (rarely white) and borne in 0.5-1-inch-diameter heads clustered near the ends of branches."
+- Common teasel: form = (none found); flower colour = white, lavender, purple
+    white, lavender, purple: "Dense clusters of lavender, purplish, or whitish-lavender flowers are borne in 1-3 inch-long, egg-shaped heads at the tips of leafless branches."
+- Cutleaf teasel: form = (none found); flower colour = white
+    white: "Dense clusters of white flowers are borne in 1-3 inch-long egg-shaped heads at the tips of leafless branches."
+- Diffuse knapweed: form = (none found); flower colour = white, pink, lavender
+    white, pink, lavender: "Flowers of both types are generally white, although can sometimes be pink or lavender."
+- Field bindweed: form = forb, vine; flower colour = white, pink
+    forb, vine: "Field bindweed is a twining perennial forb native to Europe and Asia."
+    white, pink: "Flowers are white, pink, or white with pink, funnel-shaped, about 1 inch across, and usually borne singly in the axils of leaves."
+- Hoary cress: form = forb; flower colour = white
+    forb: "Hoary Cress (Lepidium draba L.) is a perennial forb introduced from Eurasia."
+    white: "The flowers are white, four-petaled, one-eighth inch across, and borne in showy, compact racemes."
+- Johnsongrass: form = grass; flower colour = (none found)
+    grass: "Johnsongrass is a warm-season, perennial grass native to Asia and northern Africa."
+- Kudzu: form = vine; flower colour = red, lavender, purple
+    vine: "Kudzu is a long-lived, semi-woody, vine with long runners that can cover the ground and climbing stems that can grow to 100 feet long and envelop nearby shrubs and trees."
+    red, lavender, purple: "Showy, fragrant lavender to purple or reddish flowers up to ½ inch long are borne in short, dense racemes."
+- Leafy spurge: form = forb; flower colour = (none found)
+    forb: "Leafy spurge is a perennial forb introduced from Europe and Asia."
+- Musk thistle: form = forb; flower colour = white, purple
+    forb: "Musk thistle is primarily a biennial, winter annual or short-lived perennial forb that was introduced from Eurasia."
+    white, purple: "Each head is 2 to 3 inches in diameter, terminal, solitary, usually nodding or bent over slightly at the ends of branches, and consisting of many, tiny, purple (rarely white) flowers."
+- Quackgrass: form = grass; flower colour = (none found)
+    grass: "Quackgrass is a cool-season perennial grass introduced from Eurasia."
+- Russian knapweed: form = forb; flower colour = rose, purple, blue
+    forb: "Russian knapweed is a perennial forb that was introduced from Asia."
+    rose, purple, blue: "Flowers are all tubular, rose to purple or blue, and borne in flask-shaped heads, about 0.5-0.75 inch long."
+- Sericea lespedeza: form = forb; flower colour = cream
+    forb: "Sericea lespedeza (Lespedeza cuneata (Dum. Cours.) G. Don) is a shrubby-looking perennial forb, two to five feet tall with many stems branching from a stout, woody, branched taproot."
+    cream: "Two types of flowers are produced individually or in small clusters along the stems: showy, mostly cross-pollinated flowers are one-quarter inch long and cream-colored with purple markings; self-pollinated flowers are smaller and less showy."
+- Spotted knapweed: form = (none found); flower colour = white, pink, purple
+    white, pink, purple: "The heads contain two types of flowers: outer one that are ray-like and inner ones that are tubular Flowers of both types vary in color from pink to purple and occasionally white."
+- Bull thistle: form = (none found); flower colour = purple
+    purple: "One to several small to intermediate sized purple flowers terminate the short, prickly-winged branches."
+- Caucasian bluestem: form = grass; flower colour = (none found)
+    grass: "Caucasian bluestem is a small blue-gray bunch grass, with flowering stems that grows 1-3 feet native to the tropical and subtropical Africa, tropical and temperate Asia and Australia."
+
+WARNINGS: 2
+- taxonomy: ITIS and Pl@ntNet name different plants for 2 federal entries, so Pl@ntNet's name was not linked: Pennisetum macrourum (ITIS: cenchrus macrourus; Pl@ntNet: Cenchrus caudatus); Pennisetum polystachion (ITIS: cenchrus polystachios; Pl@ntNet: Setaria parviflora)
+- taxonomy: 6 names were not found in ITIS, so they are matched by their printed name only: Moraea flaccida, Moraea miniata, Moraea ochroleuca, Moraea pallida, Onopordum acaulon, Senecio inaequidens

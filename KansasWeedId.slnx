@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KansasWeedId.App/KansasWeedId.App.csproj" />
+    <Project Path="src/KansasWeedId.Core/KansasWeedId.Core.csproj" />
+    <Project Path="src/WeedData.Importer/WeedData.Importer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KansasWeedId.Core.Tests/KansasWeedId.Core.Tests.csproj" />
+    <Project Path="tests/WeedData.Importer.Tests/WeedData.Importer.Tests.csproj" />
+  </Folder>
+</Solution>

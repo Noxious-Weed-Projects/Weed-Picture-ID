@@ -1,0 +1,55 @@
+<ContentPage
+    x:Class="KansasWeedId.App.Views.SightingsPage"
+    xmlns:vm="clr-namespace:KansasWeedId.App.ViewModels"
+    x:DataType="vm:SightingsViewModel"
+    Title="Sightings">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16,12" Spacing="12" MaximumWidthRequest="760" HorizontalOptions="Start">
+
+            <Label Text="{Binding OnDeviceOnly}" LineBreakMode="WordWrap" />
+            <Label Text="{Binding Message}" IsVisible="{Binding Message, Converter={StaticResource HasText}}" Style="{StaticResource ErrorText}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+
+            <Button Text="Add a sighting" Command="{Binding AddCommand}" HorizontalOptions="Start" />
+
+            <Label Text="No sightings yet." IsVisible="{Binding HasSightings, Converter={StaticResource Not}}" />
+
+            <VerticalStackLayout Spacing="8" IsVisible="{Binding HasSightings}">
+                <Label Text="{Binding CountLine}" Style="{StaticResource Secondary}" />
+                <VerticalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Sightings}">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate x:DataType="vm:SightingRow">
+                            <Border Style="{StaticResource Card}">
+                                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="12">
+                                    <Image Grid.Column="0" Source="{Binding PhotoPath}" IsVisible="{Binding HasPhoto}" Aspect="AspectFill" HeightRequest="84" WidthRequest="84" VerticalOptions="Start"
+                                           SemanticProperties.Description="Photo of the plant" />
+                                    <VerticalStackLayout Grid.Column="1" Spacing="2">
+                                        <Label Text="{Binding Name}" FontFamily="OpenSansSemibold" FontSize="17" LineBreakMode="WordWrap" />
+                                        <Label Text="{Binding Status}" LineBreakMode="WordWrap" />
+                                        <Label Text="{Binding When}" />
+                                        <Label Text="{Binding Where}" LineBreakMode="WordWrap" />
+                                        <Label Text="{Binding Stage, StringFormat='Growth stage: {0}'}" IsVisible="{Binding HasStage}" LineBreakMode="WordWrap" />
+                                        <Button Text="Open" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" SemanticProperties.Description="{Binding OpenLabel}"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:SightingsViewModel}}, Path=OpenCommand}" CommandParameter="{Binding .}" />
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <!-- Export -->
+            <Label Text="Export" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+            <Border Style="{StaticResource Callout}">
+                <Label Text="{Binding ExportNote}" LineBreakMode="WordWrap" />
+            </Border>
+            <Button Text="Export to CSV" Command="{Binding ExportCsvCommand}" IsEnabled="{Binding NotBusy}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" />
+            <Button Text="Export CSV with photos (zip)" Command="{Binding ExportZipCommand}" IsEnabled="{Binding NotBusy}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" LineBreakMode="WordWrap" />
+            <ActivityIndicator IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}" HorizontalOptions="Start" />
+            <Label Text="{Binding ExportMessage}" IsVisible="{Binding ExportMessage, Converter={StaticResource HasText}}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" Margin="0,0,0,16" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

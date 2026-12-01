@@ -1,0 +1,120 @@
+<ContentPage
+    x:Class="KansasWeedId.App.Views.TreatmentPage"
+    xmlns:vm="clr-namespace:KansasWeedId.App.ViewModels"
+    x:DataType="vm:TreatmentViewModel"
+    Title="{Binding PageTitle}">
+
+    <Grid RowDefinitions="Auto,*">
+
+        <!-- Stays on screen while a herbicide treatment is being recorded -->
+        <Border Grid.Row="0" Style="{StaticResource LabelNotice}" Margin="16,8,16,0">
+            <Label Text="{Binding LabelNotice}" Style="{StaticResource LabelNoticeText}" />
+        </Border>
+
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Padding="16,12" Spacing="10" MaximumWidthRequest="760" HorizontalOptions="Start">
+
+                <Label Text="{Binding SiteName, StringFormat='Site: {0}'}" FontFamily="OpenSansSemibold" FontSize="17" LineBreakMode="WordWrap" />
+                <Label Text="{Binding Message}" IsVisible="{Binding Message, Converter={StaticResource HasText}}" Style="{StaticResource ErrorText}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+
+                <Label Text="Date of treatment" FontFamily="OpenSansSemibold" />
+                <DatePicker Date="{Binding Date}" HorizontalOptions="Start" SemanticProperties.Description="Date of treatment" />
+
+                <Label Text="Weed treated" FontFamily="OpenSansSemibold" IsVisible="{Binding CanChooseWeed}" />
+                <Picker ItemsSource="{Binding WeedNames}" SelectedItem="{Binding SelectedWeed}" IsVisible="{Binding CanChooseWeed}" SemanticProperties.Description="Weed treated" />
+                <Label Text="{Binding MissingWeedLine}" IsVisible="{Binding WeedMissing}" LineBreakMode="WordWrap" />
+
+                <VerticalStackLayout Spacing="10" IsVisible="{Binding ShowForm}">
+
+                    <!-- Where rotation stands for this weed at this site -->
+                    <Border Style="{StaticResource Card}" IsVisible="{Binding HasWeed}">
+                        <VerticalStackLayout Spacing="4">
+                            <Label Text="{Binding RotationLine}" LineBreakMode="WordWrap" />
+                            <Label Text="{Binding SuggestionLine}" LineBreakMode="WordWrap" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Label Text="Herbicide used" FontFamily="OpenSansSemibold" />
+                    <Picker ItemsSource="{Binding HerbicideNames}" SelectedItem="{Binding SelectedHerbicide}" IsVisible="{Binding HasWeed}" SemanticProperties.Description="Herbicide from this weed's KDA list" />
+                    <Label Text="Names and group numbers are as printed in the weed's KDA document. For a tank mix or pre-mix, choose each herbicide in turn." Style="{StaticResource Secondary}" IsVisible="{Binding HasWeed}" />
+
+                    <VerticalStackLayout Spacing="6" IsVisible="{Binding HasChosen}" BindableLayout.ItemsSource="{Binding Chosen}">
+                        <BindableLayout.ItemTemplate>
+                            <DataTemplate x:DataType="vm:ChosenHerbicide">
+                                <Border Style="{StaticResource Card}">
+                                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                                        <VerticalStackLayout Grid.Column="0" VerticalOptions="Center">
+                                            <Label Text="{Binding Name}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+                                            <Label Text="{Binding GroupText}" />
+                                        </VerticalStackLayout>
+                                        <Button Grid.Column="1" Text="Remove" Style="{StaticResource OutlineButton}" VerticalOptions="Center" SemanticProperties.Description="{Binding RemoveLabel}"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:TreatmentViewModel}}, Path=RemoveCommand}" CommandParameter="{Binding .}" />
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </BindableLayout.ItemTemplate>
+                    </VerticalStackLayout>
+
+                    <!-- The rotation flag -->
+                    <Border Style="{StaticResource Callout}" IsVisible="{Binding RotationWarning, Converter={StaticResource HasText}}">
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="{Binding RotationWarning}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+                            <Label Text="{Binding AdviceQuote, StringFormat='“{0}”'}" Style="{StaticResource DocumentText}" IsVisible="{Binding AdviceQuote, Converter={StaticResource HasText}}" />
+                            <Label Text="{Binding AdviceAttribution}" Style="{StaticResource Secondary}" IsVisible="{Binding AdviceAttribution, Converter={StaticResource HasText}}" LineBreakMode="WordWrap" />
+                        </VerticalStackLayout>
+                    </Border>
+                    <Label Text="{Binding HerbicideNote, StringFormat='App note: {0}'}" IsVisible="{Binding HerbicideNote, Converter={StaticResource HasText}}" LineBreakMode="WordWrap" />
+                    <Label Text="{Binding GroupNote}" IsVisible="{Binding GroupNote, Converter={StaticResource HasText}}" LineBreakMode="WordWrap" />
+
+                    <Label Text="A herbicide not on this weed's list" FontFamily="OpenSansSemibold" Margin="0,6,0,0" />
+                    <Entry Text="{Binding OtherName}" Placeholder="Herbicide name from the product label" MaxLength="80" SemanticProperties.Hint="Name of a herbicide not on the list" />
+                    <Entry Text="{Binding OtherGroups}" Placeholder="Group number from the label, e.g. 4" MaxLength="20" WidthRequest="260" HorizontalOptions="Start" SemanticProperties.Hint="Mode-of-action group number from the product label" />
+                    <Button Text="Add this herbicide" Command="{Binding AddOtherCommand}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" />
+                    <Label Text="{Binding OtherMessage}" IsVisible="{Binding OtherMessage, Converter={StaticResource HasText}}" Style="{StaticResource ErrorText}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+
+                    <Label Text="Product name (optional)" FontFamily="OpenSansSemibold" />
+                    <Entry Text="{Binding ProductName}" MaxLength="80" Placeholder="Product name" SemanticProperties.Hint="Product name, optional" />
+
+                    <Label Text="Growth stage of the weed" FontFamily="OpenSansSemibold" />
+                    <Entry Text="{Binding GrowthStage}" Placeholder="For example rosette, bud, early bloom" MaxLength="80" SemanticProperties.Hint="Growth stage of the weed" />
+
+                    <Label Text="Notes" FontFamily="OpenSansSemibold" />
+                    <Editor Text="{Binding Notes}" AutoSize="TextChanges" MaxLength="1000" MinimumHeightRequest="70" Placeholder="Notes about the treatment" SemanticProperties.Hint="Notes about the treatment" />
+                    <Label Text="{Binding NotesHint}" Style="{StaticResource Secondary}" />
+
+                    <Label Text="Follow-up check" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="10">
+                        <Switch Grid.Column="0" IsToggled="{Binding HasFollowUpDue}" SemanticProperties.Description="Set a follow-up date" />
+                        <Label Grid.Column="1" Text="Set a date to check this treatment" VerticalOptions="Center" LineBreakMode="WordWrap" />
+                    </Grid>
+                    <VerticalStackLayout Spacing="8" IsVisible="{Binding HasFollowUpDue}">
+                        <DatePicker Date="{Binding FollowUpDue}" HorizontalOptions="Start" SemanticProperties.Description="Follow-up date" />
+                        <Label Text="{Binding FollowUpNote}" Style="{StaticResource Secondary}" />
+                        <Grid ColumnDefinitions="Auto,*" ColumnSpacing="10">
+                            <Switch Grid.Column="0" IsToggled="{Binding Remind}" SemanticProperties.Description="Remind me on the follow-up date" />
+                            <Label Grid.Column="1" Text="Remind me on that date" VerticalOptions="Center" LineBreakMode="WordWrap" />
+                        </Grid>
+                        <Label Text="{Binding ReminderNote}" Style="{StaticResource Secondary}" />
+                    </VerticalStackLayout>
+
+                    <Label Text="Result at follow-up" FontFamily="OpenSansSemibold" />
+                    <Picker ItemsSource="{Binding Results}" SelectedItem="{Binding SelectedResult}" SemanticProperties.Description="Result at follow-up" />
+                    <VerticalStackLayout Spacing="8" IsVisible="{Binding HasResult}">
+                        <Label Text="Date checked" FontFamily="OpenSansSemibold" />
+                        <DatePicker Date="{Binding FollowUpDate}" HorizontalOptions="Start" SemanticProperties.Description="Date the treatment was checked" />
+                        <Label Text="What you saw" FontFamily="OpenSansSemibold" />
+                        <Editor Text="{Binding FollowUpNotes}" AutoSize="TextChanges" MaxLength="1000" MinimumHeightRequest="70" Placeholder="What you saw" SemanticProperties.Hint="What you saw at the follow-up check" />
+                    </VerticalStackLayout>
+
+                </VerticalStackLayout>
+
+                <!-- Repeated here, beside the button that causes it -->
+                <Label Text="{Binding Message}" IsVisible="{Binding Message, Converter={StaticResource HasText}}" Style="{StaticResource ErrorText}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+                <Button Text="Save" Command="{Binding SaveCommand}" HorizontalOptions="Start" Margin="0,8,0,0" />
+                <Button Text="Delete this treatment" Command="{Binding DeleteCommand}" IsVisible="{Binding IsExisting}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" Margin="0,0,0,16" />
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+
+</ContentPage>

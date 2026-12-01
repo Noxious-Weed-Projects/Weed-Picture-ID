@@ -1,0 +1,82 @@
+<ContentPage
+    x:Class="KansasWeedId.App.Views.SightingPage"
+    xmlns:vm="clr-namespace:KansasWeedId.App.ViewModels"
+    x:DataType="vm:SightingViewModel"
+    Title="{Binding PageTitle}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16,12" Spacing="10" MaximumWidthRequest="760" HorizontalOptions="Start">
+
+            <Label Text="{Binding Message}" IsVisible="{Binding Message, Converter={StaticResource HasText}}" Style="{StaticResource ErrorText}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+
+            <VerticalStackLayout Spacing="10" IsVisible="{Binding IsMissing, Converter={StaticResource Not}}">
+
+                <!-- Photos -->
+                <Label Text="Photos" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                <Label Text="{Binding PhotoHint}" Style="{StaticResource Secondary}" />
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                    <Button Grid.Column="0" Text="Take a photo" Command="{Binding TakePhotoCommand}" IsEnabled="{Binding CanAddPhoto}" LineBreakMode="WordWrap" />
+                    <Button Grid.Column="1" Text="Choose photos" Command="{Binding ChoosePhotosCommand}" IsEnabled="{Binding CanAddPhoto}" Style="{StaticResource OutlineButton}" LineBreakMode="WordWrap" />
+                </Grid>
+                <Label Text="{Binding PhotoMessage}" IsVisible="{Binding PhotoMessage, Converter={StaticResource HasText}}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+                <FlexLayout Wrap="Wrap" IsVisible="{Binding HasPhotos}" BindableLayout.ItemsSource="{Binding Photos}">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate x:DataType="vm:SightingPhoto">
+                            <VerticalStackLayout Spacing="4" Margin="0,0,10,10">
+                                <Image Source="{Binding Path}" Aspect="AspectFill" HeightRequest="120" WidthRequest="120" SemanticProperties.Description="Photo of the plant" />
+                                <Button Text="Remove" Style="{StaticResource OutlineButton}" SemanticProperties.Description="{Binding RemoveLabel}"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:SightingViewModel}}, Path=RemovePhotoCommand}" CommandParameter="{Binding .}" />
+                            </VerticalStackLayout>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </FlexLayout>
+
+                <!-- What it was taken to be -->
+                <Label Text="Plant" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                <Label Text="{Binding IdentifiedLine}" IsVisible="{Binding IdentifiedLine, Converter={StaticResource HasText}}" LineBreakMode="WordWrap" />
+                <Picker ItemsSource="{Binding PlantChoices}" SelectedItem="{Binding SelectedPlant}" SemanticProperties.Description="Plant" />
+                <Picker ItemsSource="{Binding FederalChoices}" SelectedItem="{Binding SelectedFederal}" IsVisible="{Binding IsFederalChoice}" SemanticProperties.Description="Species on the federal quarantine list" />
+                <Entry Text="{Binding OtherName}" IsVisible="{Binding IsOtherChoice}" Placeholder="Name of the plant" MaxLength="120" SemanticProperties.Hint="Name of the plant" />
+
+                <Label Text="Growth stage" FontFamily="OpenSansSemibold" />
+                <Entry Text="{Binding GrowthStage}" Placeholder="For example rosette, bud, early bloom" MaxLength="80" SemanticProperties.Hint="Growth stage" />
+
+                <!-- When -->
+                <Label Text="Date and time" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                <FlexLayout Wrap="Wrap">
+                    <DatePicker Date="{Binding Date}" Margin="0,0,12,6" SemanticProperties.Description="Date of the sighting" />
+                    <TimePicker Time="{Binding Time}" Margin="0,0,12,6" SemanticProperties.Description="Time of the sighting" />
+                </FlexLayout>
+
+                <!-- Where -->
+                <Label Text="GPS point" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                <Button Text="Use my location" Command="{Binding UseLocationCommand}" HorizontalOptions="Start" />
+                <ActivityIndicator IsRunning="{Binding IsLocating}" IsVisible="{Binding IsLocating}" HorizontalOptions="Start" />
+                <Label Text="{Binding LocationMessage}" IsVisible="{Binding LocationMessage, Converter={StaticResource HasText}}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+                <Label Text="{Binding AccuracyLine}" IsVisible="{Binding AccuracyLine, Converter={StaticResource HasText}}" LineBreakMode="WordWrap" />
+                <Label Text="Latitude (decimal degrees)" FontFamily="OpenSansSemibold" />
+                <Entry Text="{Binding Latitude}" Placeholder="Latitude, for example 38.523100" Keyboard="Text" MaxLength="20" WidthRequest="320" HorizontalOptions="Start" SemanticProperties.Hint="Latitude in decimal degrees" />
+                <Label Text="Longitude (decimal degrees)" FontFamily="OpenSansSemibold" />
+                <Entry Text="{Binding Longitude}" Placeholder="Longitude, for example -99.309120" Keyboard="Text" MaxLength="20" WidthRequest="320" HorizontalOptions="Start" SemanticProperties.Hint="Longitude in decimal degrees" />
+                <Button Text="Clear the GPS point" Command="{Binding ClearLocationCommand}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" />
+
+                <!-- Notes -->
+                <Label Text="Notes" Style="{StaticResource SectionHeading}" SemanticProperties.HeadingLevel="Level2" />
+                <Editor Text="{Binding Notes}" AutoSize="TextChanges" MaxLength="1000" MinimumHeightRequest="80" Placeholder="Notes about the sighting" SemanticProperties.Hint="Notes about the sighting" />
+                <Label Text="{Binding NotesHint}" Style="{StaticResource Secondary}" />
+
+                <Label Text="Site in the treatment log (optional)" FontFamily="OpenSansSemibold" />
+                <Picker ItemsSource="{Binding SiteNames}" SelectedItem="{Binding SelectedSite}" SemanticProperties.Description="Site in the treatment log, optional" />
+
+                <Label Text="{Binding OnDeviceOnly}" Style="{StaticResource Secondary}" LineBreakMode="WordWrap" />
+
+                <!-- Repeated here, beside the button that causes it -->
+                <Label Text="{Binding Message}" IsVisible="{Binding Message, Converter={StaticResource HasText}}" Style="{StaticResource ErrorText}" FontFamily="OpenSansSemibold" LineBreakMode="WordWrap" />
+                <Button Text="Save sighting" Command="{Binding SaveCommand}" HorizontalOptions="Start" />
+                <Button Text="Delete this sighting" Command="{Binding DeleteCommand}" IsVisible="{Binding IsExisting}" Style="{StaticResource OutlineButton}" HorizontalOptions="Start" Margin="0,0,0,16" />
+
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
